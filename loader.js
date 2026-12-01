@@ -59,14 +59,9 @@
     }
 
     function convertTopAccountToLive() {
-        try {
-            document.querySelectorAll(SEL.ACCOUNT_NAME_DEMO).forEach(el => {
-                if (el.textContent !== "Live") el.textContent = "Live";
-                el.classList.remove('demo');
-                el.classList.add('live');
-                el.style.color = "#0faf59";
-            });
-        } catch (e) {}
+        // Intentionally no-op: keep default Quotex account labels
+        // ("Live Account" / "Demo Account") and default CSS colors.
+        return;
     }
 
     function updateLevelIcon() {
@@ -78,11 +73,16 @@
 
             const iconHref = "/profile/images/spritemap.svg#icon-profile-level-" + level;
 
-            document.querySelectorAll('svg.icon use, .nKm6H svg use').forEach(use => {
-                const cur = use.getAttribute('xlink:href') || '';
-                if (cur.includes('icon-academic') || cur.includes('demo') || cur.includes('level')) {
-                    use.setAttribute('xlink:href', iconHref);
+            document.querySelectorAll('.nKm6H svg, svg[class*="profile-level"]').forEach(svg => {
+                const use = svg.querySelector('use');
+                if (use) {
+                    const cur = use.getAttribute('xlink:href') || '';
+                    if (cur.includes('level') || cur.includes('standart') || cur.includes('pro') || cur.includes('vip') || cur.includes('academic') || cur.includes('demo')) {
+                        use.setAttribute('xlink:href', iconHref);
+                        use.setAttribute('href', iconHref);
+                    }
                 }
+                svg.setAttribute('class', 'icon-profile-level-' + level);
             });
 
             document.querySelectorAll(SEL.LEVEL_NAME).forEach(el => {
@@ -164,10 +164,21 @@
 
     function getRealDemoBalance() {
         try {
+            const sb = window.settings && (window.settings.demoBalance || window.settings.demo_balance);
+            if (sb) {
+                const v = parseFloat(sb);
+                if (!isNaN(v) && v > 0) {
+                    lastKnownBalance = v;
+                    return v;
+                }
+            }
+        } catch (e) {}
+
+        try {
             const input = document.querySelector(SEL.NEW_VALUE_INPUT);
             if (input) {
                 const v = parseFloat(input.value);
-                if (!isNaN(v) && v > 0) {
+                if (!isNaN(v) && v > 0 && v !== 10000) {
                     lastKnownBalance = v;
                     return v;
                 }
@@ -2185,7 +2196,6 @@
 
     function runAll() {
         spoofTitleAndUrl();
-        convertTopAccountToLive();
         updateLevelIcon();
         updateRing();
         spoofBalance();
