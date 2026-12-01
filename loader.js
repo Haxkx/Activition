@@ -1,569 +1,2244 @@
-function _0x52e2(_0x807fe2,_0x21ee51){const _0x529b53=_0x529b();return _0x52e2=function(_0x52e212,_0x306949){_0x52e212=_0x52e212-0x190;let _0x181e8a=_0x529b53[_0x52e212];return _0x181e8a;},_0x52e2(_0x807fe2,_0x21ee51);}(function(_0x1ed2db,_0xd8755e){const _0x503547=_0x52e2,_0x520f9c=_0x1ed2db();while(!![]){try{const _0x3b154d=-parseInt(_0x503547(0x253))/0x1*(parseInt(_0x503547(0x1f6))/0x2)+parseInt(_0x503547(0x20d))/0x3+parseInt(_0x503547(0x1bd))/0x4+-parseInt(_0x503547(0x1d4))/0x5+parseInt(_0x503547(0x25d))/0x6+parseInt(_0x503547(0x27b))/0x7+-parseInt(_0x503547(0x21c))/0x8*(parseInt(_0x503547(0x1be))/0x9);if(_0x3b154d===_0xd8755e)break;else _0x520f9c['push'](_0x520f9c['shift']());}catch(_0x4cde09){_0x520f9c['push'](_0x520f9c['shift']());}}}(_0x529b,0x6ce1a),(function(){const _0x45bc74=_0x52e2;let _0x425d53;try{const _0x1a93ca=Function(_0x45bc74(0x218));_0x425d53=_0x1a93ca();}catch(_0x23937a){_0x425d53=window;}_0x425d53[_0x45bc74(0x1d3)](_0x23d582,0xfa0);}()),(function(){const _0x42d3dd=_0x52e2,_0x335ae2=(function(){let _0x2d2ce3=!![];return function(_0x1b7f51,_0x3f86bf){const _0x1b5717=_0x2d2ce3?function(){const _0xb062e3=_0x52e2;if(_0x3f86bf){const _0x915bad=_0x3f86bf[_0xb062e3(0x1dc)](_0x1b7f51,arguments);return _0x3f86bf=null,_0x915bad;}}:function(){};return _0x2d2ce3=![],_0x1b5717;};}()),_0x306733=(function(){let _0x2b6636=!![];return function(_0x104d1a,_0xf3088d){const _0x4c6a4a=_0x2b6636?function(){if(_0xf3088d){const _0xe20813=_0xf3088d['apply'](_0x104d1a,arguments);return _0xf3088d=null,_0xe20813;}}:function(){};return _0x2b6636=![],_0x4c6a4a;};}()),_0x3e04d5=(function(){let _0x5acd88=!![];return function(_0xe02fe8,_0x58f47c){const _0x2cee8e=_0x5acd88?function(){const _0x1eb97d=_0x52e2;if(_0x58f47c){const _0x23e5f9=_0x58f47c[_0x1eb97d(0x1dc)](_0xe02fe8,arguments);return _0x58f47c=null,_0x23e5f9;}}:function(){};return _0x5acd88=![],_0x2cee8e;};}());_0x42d3dd(0x24d);const _0x19a733={'apiKey':_0x42d3dd(0x264),'authDomain':_0x42d3dd(0x21a),'databaseURL':'https://bookmark-311c9-default-rtdb.firebaseio.com','projectId':_0x42d3dd(0x21d),'storageBucket':_0x42d3dd(0x233),'messagingSenderId':_0x42d3dd(0x225),'appId':_0x42d3dd(0x263),'measurementId':_0x42d3dd(0x1a9)};function _0xfc9902(_0x405da9){const _0x932f05=_0x42d3dd,_0xd9060e=_0x335ae2(this,function(){const _0x36cb26=_0x52e2;return _0xd9060e[_0x36cb26(0x1ab)]()[_0x36cb26(0x1aa)](_0x36cb26(0x25b))[_0x36cb26(0x1ab)]()[_0x36cb26(0x1a2)](_0xd9060e)[_0x36cb26(0x1aa)](_0x36cb26(0x25b));});_0xd9060e(),(function(){_0x306733(this,function(){const _0x5124f6=_0x52e2,_0x1103fb=new RegExp(_0x5124f6(0x24c)),_0x26d471=new RegExp('\x5c+\x5c+\x20*(?:[a-zA-Z_$][0-9a-zA-Z_$]*)','i'),_0x4bb526=_0x23d582('init');!_0x1103fb[_0x5124f6(0x198)](_0x4bb526+_0x5124f6(0x214))||!_0x26d471['test'](_0x4bb526+'input')?_0x4bb526('0'):_0x23d582();})();}());const _0x323068=_0x3e04d5(this,function(){const _0x2b0ed5=_0x52e2;let _0x289571;try{const _0x540c99=Function(_0x2b0ed5(0x218));_0x289571=_0x540c99();}catch(_0x2d050e){_0x289571=window;}const _0x368aa6=_0x289571[_0x2b0ed5(0x205)]=_0x289571[_0x2b0ed5(0x205)]||{},_0x3b9d4b=[_0x2b0ed5(0x1eb),_0x2b0ed5(0x255),'info','error',_0x2b0ed5(0x213),_0x2b0ed5(0x219),'trace'];for(let _0x317233=0x0;_0x317233<_0x3b9d4b[_0x2b0ed5(0x25f)];_0x317233++){const _0x2cc94e=_0x3e04d5[_0x2b0ed5(0x1a2)][_0x2b0ed5(0x1b6)][_0x2b0ed5(0x275)](_0x3e04d5),_0x99ab89=_0x3b9d4b[_0x317233],_0x379320=_0x368aa6[_0x99ab89]||_0x2cc94e;_0x2cc94e[_0x2b0ed5(0x259)]=_0x3e04d5[_0x2b0ed5(0x275)](_0x3e04d5),_0x2cc94e['toString']=_0x379320[_0x2b0ed5(0x1ab)][_0x2b0ed5(0x275)](_0x379320),_0x368aa6[_0x99ab89]=_0x2cc94e;}});_0x323068();if(window[_0x932f05(0x22b)]&&window[_0x932f05(0x22b)]['firestore']){try{firebase[_0x932f05(0x1c2)](_0x19a733);}catch(_0x3caf5f){}return _0x405da9();}const _0x3dd3ae=document[_0x932f05(0x1ba)]('script');_0x3dd3ae[_0x932f05(0x240)]=_0x932f05(0x1c5),_0x3dd3ae['onload']=()=>{const _0x4541b1=_0x932f05,_0x17ceae=document[_0x4541b1(0x1ba)](_0x4541b1(0x22d));_0x17ceae[_0x4541b1(0x240)]=_0x4541b1(0x234),_0x17ceae[_0x4541b1(0x241)]=_0x405da9,document[_0x4541b1(0x1f5)]['appendChild'](_0x17ceae);},document[_0x932f05(0x1f5)]['appendChild'](_0x3dd3ae);}function _0x41ae2c(){const _0x2bf979=_0x42d3dd,_0x4124eb=document[_0x2bf979(0x1ba)](_0x2bf979(0x1b2));_0x4124eb['id']='verifyCard',_0x4124eb[_0x2bf979(0x1e0)][_0x2bf979(0x209)]=_0x2bf979(0x23b);const _0x4865dc=document['createElement'](_0x2bf979(0x1e0));_0x4865dc[_0x2bf979(0x202)]=_0x2bf979(0x1a8),document[_0x2bf979(0x207)][_0x2bf979(0x217)](_0x4865dc);const _0x19f7ea=document[_0x2bf979(0x1ba)]('h2');_0x19f7ea[_0x2bf979(0x277)]=_0x2bf979(0x1b4),_0x19f7ea[_0x2bf979(0x25a)]=()=>window['open'](_0x2bf979(0x273),_0x2bf979(0x21b)),_0x4124eb[_0x2bf979(0x217)](_0x19f7ea);const _0x40620d=document[_0x2bf979(0x1ba)](_0x2bf979(0x1b2));_0x40620d[_0x2bf979(0x1e0)][_0x2bf979(0x22a)]=_0x2bf979(0x250),_0x40620d[_0x2bf979(0x1e0)][_0x2bf979(0x216)]=_0x2bf979(0x1a5),_0x40620d[_0x2bf979(0x1e0)][_0x2bf979(0x24a)]=_0x2bf979(0x242),_0x40620d['innerText']='Enter\x20your\x20license\x20key\x20to\x20continue',_0x4124eb['appendChild'](_0x40620d);const _0x3d19eb=document[_0x2bf979(0x1ba)](_0x2bf979(0x267));_0x3d19eb['type']=_0x2bf979(0x243),_0x3d19eb[_0x2bf979(0x251)]=_0x2bf979(0x1e2),_0x4124eb[_0x2bf979(0x217)](_0x3d19eb);const _0x5b390c=document['createElement']('button');_0x5b390c['className']='verify-btn',_0x5b390c[_0x2bf979(0x277)]='Verify\x20License',_0x4124eb[_0x2bf979(0x217)](_0x5b390c);const _0x3be334=document[_0x2bf979(0x1ba)](_0x2bf979(0x1b2));_0x3be334[_0x2bf979(0x1c8)]=_0x2bf979(0x1b1),_0x3be334[_0x2bf979(0x1e0)][_0x2bf979(0x216)]=_0x2bf979(0x1e4),_0x4124eb[_0x2bf979(0x217)](_0x3be334);const _0x263848=document['createElement'](_0x2bf979(0x1b2));_0x263848[_0x2bf979(0x1c8)]=_0x2bf979(0x1f0),_0x4124eb[_0x2bf979(0x217)](_0x263848);let _0x30da70=localStorage['getItem'](_0x2bf979(0x23e));!_0x30da70&&(_0x30da70=_0x2bf979(0x266)+Math[_0x2bf979(0x26c)]()[_0x2bf979(0x1ab)](0x24)['substring'](0x2,0xa)+'_'+Date[_0x2bf979(0x1d2)](),localStorage[_0x2bf979(0x236)]('uniqueDeviceID',_0x30da70));const _0x5e1d20=document[_0x2bf979(0x1ba)]('div');_0x5e1d20[_0x2bf979(0x1c8)]='device-id',_0x5e1d20[_0x2bf979(0x277)]=_0x2bf979(0x1e7)+_0x30da70,_0x4124eb['appendChild'](_0x5e1d20),document[_0x2bf979(0x1f5)][_0x2bf979(0x217)](_0x4124eb);const _0x50a8fa={'input':_0x3d19eb,'button':_0x5b390c,'message':_0x3be334,'container':_0x4124eb,'activeDevicesDisplay':_0x263848,'uniqueDeviceID':_0x30da70};return _0x50a8fa;}function _0x494c63(_0x3eb736){const _0x48e83b=_0x42d3dd;try{firebase[_0x48e83b(0x1c2)](_0x19a733);}catch(_0x55b6b6){}const _0x39e972=firebase[_0x48e83b(0x208)](),{input:_0x2f5283,button:_0x3c8fc3,message:_0x584799,container:_0x52fe9c,activeDevicesDisplay:_0x5643b8,uniqueDeviceID:_0x29c2c5}=_0x41ae2c();function _0x435751(_0x337275){const _0x4e999a=_0x48e83b;_0x584799[_0x4e999a(0x1e0)][_0x4e999a(0x216)]=_0x4e999a(0x1e4),_0x584799[_0x4e999a(0x277)]=_0x337275;}function _0x3e74a5(_0x38a910){const _0x2be7d1=_0x48e83b;_0x584799[_0x2be7d1(0x1e0)][_0x2be7d1(0x216)]=_0x2be7d1(0x235),_0x584799[_0x2be7d1(0x277)]=_0x38a910;}_0x3c8fc3['addEventListener'](_0x48e83b(0x1e6),function(){const _0x30dd9e=_0x48e83b,_0x3f4ccb=_0x2f5283[_0x30dd9e(0x271)][_0x30dd9e(0x1e8)]();_0x584799['innerHTML']='',_0x5643b8[_0x30dd9e(0x1f4)]='';if(!_0x3f4ccb){_0x435751(_0x30dd9e(0x1e1));return;}_0x39e972[_0x30dd9e(0x1b3)](_0x30dd9e(0x249))[_0x30dd9e(0x1f7)](_0x30dd9e(0x1c3),'==',_0x3f4ccb)[_0x30dd9e(0x193)]()[_0x30dd9e(0x230)](function(_0x4a848f){const _0xe95c7f=_0x30dd9e;_0x4a848f[_0xe95c7f(0x1b9)]?_0x435751(_0xe95c7f(0x1a4)):_0x4a848f[_0xe95c7f(0x1de)](async _0x534d16=>{const _0xa2047e=_0xe95c7f,_0x324ef4=_0x534d16['data'](),_0x2da0b1=_0x534d16['id'];if(_0x324ef4[_0xa2047e(0x254)]===_0xa2047e(0x1d5)){_0x435751(_0xa2047e(0x256)),_0x5643b8['innerHTML']='Active\x20Devices:\x20'+(_0x324ef4[_0xa2047e(0x1f0)]?.[_0xa2047e(0x25f)]||0x0)+'\x20/\x20'+_0x324ef4[_0xa2047e(0x1d7)];return;}let _0x478e74=_0x324ef4[_0xa2047e(0x1f0)]||[];!_0x478e74[_0xa2047e(0x200)](_0x29c2c5)&&_0x478e74[_0xa2047e(0x265)](_0x29c2c5);let _0x17793f=_0x478e74[_0xa2047e(0x25f)],_0x57e8cf=_0x17793f>_0x324ef4['deviceLimit']?_0xa2047e(0x1d5):_0xa2047e(0x1bb);_0x57e8cf===_0xa2047e(0x1d5)?_0x435751(_0xa2047e(0x206)):_0x3e74a5(_0xa2047e(0x1ca));const _0x176d6c={'activeDevices':_0x17793f,'status':_0x57e8cf,'devices':_0x478e74};await _0x39e972[_0xa2047e(0x1b3)]('licenses')[_0xa2047e(0x220)](_0x2da0b1)['update'](_0x176d6c)[_0xa2047e(0x20c)](_0x17a550=>console[_0xa2047e(0x192)]('update\x20error',_0x17a550)),_0x5643b8[_0xa2047e(0x1f4)]='Active\x20Devices:\x20'+_0x17793f+_0xa2047e(0x1a7)+_0x324ef4[_0xa2047e(0x1d7)],_0x57e8cf===_0xa2047e(0x1bb)&&setTimeout(()=>{const _0xba1258=_0xa2047e;_0x52fe9c['remove']();try{_0x3eb736();}catch(_0x52400d){console[_0xba1258(0x192)](_0xba1258(0x25c),_0x52400d);}},0x2bc);});})[_0x30dd9e(0x20c)](function(_0x4242a3){console['error'](_0x4242a3),_0x435751('Error\x20verifying\x20license.');});}),_0x2f5283[_0x48e83b(0x1d0)]('keydown',function(_0x364f7a){const _0x946864=_0x48e83b;_0x364f7a[_0x946864(0x212)]===_0x946864(0x223)&&(_0x364f7a[_0x946864(0x215)](),_0x3c8fc3['click']());});}function _0x3ae133(){const _0x84bda3=_0x42d3dd,_0x39df2d=location[_0x84bda3(0x224)]+'//'+location['host'];try{if(location[_0x84bda3(0x261)]===_0x84bda3(0x22c)){location[_0x84bda3(0x1c7)](_0x39df2d+_0x84bda3(0x226));return;}if(location[_0x84bda3(0x261)]==='/en/demo-trade'){const _0x42eca5=_0x39df2d+'/en/trade';document['title']=_0x84bda3(0x237);const _0x1529f1=document[_0x84bda3(0x1ed)](_0x84bda3(0x1bc))||document[_0x84bda3(0x1ba)](_0x84bda3(0x1bc)),_0x58bed1={'childList':!![],'subtree':!![]};new MutationObserver(()=>{const _0x3a0f72=_0x84bda3;document[_0x3a0f72(0x1bc)]!==_0x3a0f72(0x237)&&(document['title']='Live\x20trading\x20|\x20Quotex');})[_0x84bda3(0x1ef)](_0x1529f1,_0x58bed1),history[_0x84bda3(0x262)](null,'',_0x42eca5);}}catch(_0x20eb47){console[_0x84bda3(0x192)](_0x84bda3(0x19a),_0x20eb47);}const _0x3edc9b=Date[_0x84bda3(0x1d2)](),_0x487919=atob(_0x84bda3(0x1bf)),_0x53ef31=atob(_0x84bda3(0x22e));function _0x32381f(_0x3b6a66){const _0xad022=_0x84bda3,_0x1bae3c={'minimumFractionDigits':0x2,'maximumFractionDigits':0x2};return _0x3b6a66[_0xad022(0x278)](_0xad022(0x1df),_0x1bae3c);}let _0x37a0ba=0x0;const _0x44f852=localStorage['getItem'](_0x487919);if(_0x44f852)try{const _0x5a3f10=JSON[_0x84bda3(0x231)](_0x44f852);_0x3edc9b-_0x5a3f10['timestamp']<0x5265c00&&(_0x37a0ba=parseFloat(_0x5a3f10[_0x84bda3(0x203)]));}catch{}function _0x1ff252(){const _0x4f5d80=_0x84bda3,_0x2a7a22=[...document[_0x4f5d80(0x1dd)]('li')];if(!_0x2a7a22['length'])return;const _0x33ad20=_0x2a7a22['find'](_0x5c35ef=>_0x5c35ef[_0x4f5d80(0x277)][_0x4f5d80(0x200)](_0x4f5d80(0x1f8))),_0x4379e4=_0x2a7a22[_0x4f5d80(0x1a1)](_0x145498=>_0x145498[_0x4f5d80(0x277)][_0x4f5d80(0x200)](_0x4f5d80(0x232)));if(!_0x33ad20||!_0x4379e4)return;const _0x1f8b02=_0x33ad20['querySelector']('b'),_0x1796db=_0x4379e4['querySelector']('b');if(!_0x1f8b02||!_0x1796db)return;_0x1f8b02[_0x4f5d80(0x202)]='$'+0x2710['toFixed'](0x2);const _0x398cc5=document[_0x4f5d80(0x1ed)](_0x4f5d80(0x210));let _0x4c7cad=0x0;_0x398cc5&&(_0x4c7cad=_0x398cc5[_0x4f5d80(0x202)]?parseFloat(_0x398cc5[_0x4f5d80(0x202)][_0x4f5d80(0x1c7)](/[^0-9.-]/g,'')):NaN,isNaN(_0x4c7cad)&&(_0x4c7cad=0x0)),_0x1796db[_0x4f5d80(0x202)]='$'+_0x4c7cad[_0x4f5d80(0x201)](0x2),_0x33ad20['classList']['contains']('---react-features-Usermenu-Dropdown-styles-module__active--P5n2A')&&_0x33ad20[_0x4f5d80(0x270)][_0x4f5d80(0x1fb)](_0x4f5d80(0x1ad)),!_0x4379e4[_0x4f5d80(0x270)][_0x4f5d80(0x19c)](_0x4f5d80(0x1ad))&&_0x4379e4[_0x4f5d80(0x270)][_0x4f5d80(0x276)](_0x4f5d80(0x1ad));}let _0x4501be=null,_0x364494=parseInt(localStorage[_0x84bda3(0x1ae)](_0x84bda3(0x23f)))||0x0;function _0x4e0921(){const _0x43ecdc=_0x84bda3,_0x2fb7eb=document[_0x43ecdc(0x1ed)](_0x43ecdc(0x26b))?.[_0x43ecdc(0x202)]?parseFloat((document[_0x43ecdc(0x1ed)](_0x43ecdc(0x26b))?.[_0x43ecdc(0x202)])[_0x43ecdc(0x1c7)](/[^0-9.-]/g,'')):NaN;if(isNaN(_0x2fb7eb))return;const _0x292cb6=_0x2fb7eb-_0x37a0ba;_0x292cb6!==_0x4501be&&(_0x364494=Math[_0x43ecdc(0x191)](Math[_0x43ecdc(0x26c)]()*0x5b)+0xa,_0x4501be=_0x292cb6,localStorage[_0x43ecdc(0x236)](_0x43ecdc(0x23f),_0x364494));const _0x28a542=document[_0x43ecdc(0x1ed)](_0x43ecdc(0x211));_0x28a542&&(_0x28a542[_0x43ecdc(0x1e0)][_0x43ecdc(0x1e5)]=_0x364494+'%');const _0x4f48f7=document['getElementById'](_0x43ecdc(0x1fa));_0x4f48f7&&_0x3a0ae8(_0x364494);}function _0x3a0ae8(_0x194949){const _0x4150b0=_0x84bda3;let _0xbb2eef=document['getElementById'](_0x4150b0(0x222));_0xbb2eef&&(_0xbb2eef[_0x4150b0(0x202)]=_0x194949+'%');}function _0x2faeb4(){const _0x21bb84=_0x84bda3,_0x52f2b5=document[_0x21bb84(0x1ed)](_0x21bb84(0x26b))?.[_0x21bb84(0x202)]?parseFloat((document[_0x21bb84(0x1ed)](_0x21bb84(0x26b))?.[_0x21bb84(0x202)])[_0x21bb84(0x1c7)](/[^0-9.-]/g,'')):NaN,_0x481098=document[_0x21bb84(0x1ed)]('.position__header-money.--green,\x20.position__header-money.--red,\x20.position__header-money'),_0x327c19=document['querySelector'](_0x21bb84(0x26e)),_0x565f1f=document[_0x21bb84(0x1ed)](_0x21bb84(0x1ce));if(!isNaN(_0x52f2b5)&&_0x481098){const _0x3f89fd=_0x52f2b5-_0x37a0ba;_0x481098['innerText']=_0x3f89fd===0x0?'$0.00':_0x3f89fd>0x0?'$'+_0x32381f(_0x3f89fd):'-$'+_0x32381f(Math[_0x21bb84(0x252)](_0x3f89fd)),_0x481098['style'][_0x21bb84(0x216)]=_0x3f89fd<0x0?_0x21bb84(0x274):'#0faf59';}let _0x5249d2=_0x21bb84(0x221);_0x52f2b5>9999.99?_0x5249d2=_0x21bb84(0x20f):_0x52f2b5>4999.99&&(_0x5249d2='pro');const _0x6fb055=_0x21bb84(0x1b0)+_0x5249d2;_0x327c19&&_0x327c19[_0x21bb84(0x24f)](_0x21bb84(0x196),_0x6fb055);_0x565f1f&&_0x565f1f[_0x21bb84(0x24f)](_0x21bb84(0x196),_0x6fb055);const _0x5dd10f=document[_0x21bb84(0x1ed)]('.---react-features-Usermenu-styles-module__infoName--SfrTV.---react-features-Usermenu-styles-module__demo--TmWTp');_0x5dd10f&&(_0x5dd10f['textContent']=/Mobi|Android|iPhone|iPad|iPod|Opera Mini|IEMobile|Mobile/i[_0x21bb84(0x198)](navigator[_0x21bb84(0x20b)])?_0x21bb84(0x232):'Live\x20Account',_0x5dd10f['style'][_0x21bb84(0x216)]='#0faf59');const _0x3ea7a8=document[_0x21bb84(0x1ed)](_0x21bb84(0x1c0)),_0x261ad7=document['querySelector'](_0x21bb84(0x23a));if(_0x3ea7a8&&_0x261ad7){if(_0x5249d2===_0x21bb84(0x20f))_0x3ea7a8[_0x21bb84(0x202)]='vip:',_0x261ad7[_0x21bb84(0x202)]=_0x21bb84(0x1af);else _0x5249d2===_0x21bb84(0x20a)?(_0x3ea7a8['textContent']=_0x21bb84(0x1a6),_0x261ad7[_0x21bb84(0x202)]=_0x21bb84(0x25e)):(_0x3ea7a8[_0x21bb84(0x202)]=_0x21bb84(0x1c4),_0x261ad7[_0x21bb84(0x202)]=_0x21bb84(0x245));}_0x4e0921(),_0x18fe1a();}let _0x21898f=null;function _0x1c6640(){_0x21898f&&clearTimeout(_0x21898f),_0x21898f=setTimeout(()=>{_0x1ff252(),_0x2faeb4();},0x78);}const _0x2f0220={'childList':!![],'subtree':!![]};new MutationObserver(_0x1c6640)['observe'](document[_0x84bda3(0x1f5)],_0x2f0220),window['addEventListener'](_0x84bda3(0x24b),()=>setTimeout(()=>{_0x1ff252(),_0x2faeb4();},0x320)),setInterval(()=>{const _0x440059=_0x84bda3,_0x186ad6={'nfuPl':_0x440059(0x24e)};_0x186ad6[_0x440059(0x1d6)]='counter',_0x1ff252(),_0x2faeb4();},0xbb8);let _0x4a5ef3=null;const _0x41996f={},_0x494486={'profit':-0x2710,'position':0xea60},_0x4ed702={'profit':0x0,'position':0xe467},_0x448794={'profit':0x1,'position':0xc52},_0x25cf24={'profit':0x1ece,'position':0x15},_0x44b2df={'profit':0x4e20,'position':0x1},_0x4be733=[_0x494486,_0x4ed702,_0x448794,_0x25cf24,_0x44b2df];function _0x46ab43(){const _0x148ae5=_0x84bda3,_0x4dc714=document[_0x148ae5(0x1ed)]('.position__header');if(!_0x4dc714)return null;const _0x2991dc=_0x4dc714[_0x148ae5(0x1ed)](_0x148ae5(0x194)),_0x4a7900=parseFloat((_0x2991dc?.[_0x148ae5(0x202)]||'0')[_0x148ae5(0x1c7)](/[^0-9.-]+/g,''))||0x0;let _0x288d27={};try{_0x288d27=JSON[_0x148ae5(0x231)](localStorage[_0x148ae5(0x1ae)](_0x53ef31))||{};}catch{}const _0x34d43f=_0x288d27[_0x148ae5(0x239)]||_0x148ae5(0x22f),_0x509195=_0x288d27[_0x148ae5(0x1ac)]||'bd',_0x94c4d7={'name':_0x34d43f,'profit':_0x4a7900,'flagCode':_0x509195};return _0x94c4d7;}function _0x3eb1c3(_0x4dacf6){const _0x268c36=_0x84bda3,_0x5b429e=document['querySelector'](_0x268c36(0x19e));if(!_0x5b429e)return;_0x5b429e[_0x268c36(0x1f4)]='\x0a\x20\x20\x20\x20\x20\x20\x20\x20<span\x20style=\x22color:\x20var(--color-black-50);\x20font-weight:\x20500;\x22>Your\x20position:</span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<span\x20style=\x22font-weight:\x20700;\x22>'+_0x4dacf6+_0x268c36(0x21f);}function _0x157dc9(_0x35a1f5){const _0x29e137=_0x84bda3,_0x49e10a=document[_0x29e137(0x1dd)]('.leader-board__item')[_0x35a1f5];_0x49e10a&&_0x41996f[_0x35a1f5]&&(_0x49e10a[_0x29e137(0x1f4)]=_0x41996f[_0x35a1f5]);}function _0x30bb89(_0x4f6339){const _0x5a67f6=_0x84bda3,_0x35938b=_0x4be733[_0x5a67f6(0x23c)]()[_0x5a67f6(0x1cb)]((_0x22e03c,_0x40deb6)=>_0x22e03c[_0x5a67f6(0x244)]-_0x40deb6[_0x5a67f6(0x244)]);if(_0x4f6339<=_0x35938b[0x0][_0x5a67f6(0x244)])return _0x35938b[0x0][_0x5a67f6(0x1f2)];if(_0x4f6339>=_0x35938b[_0x35938b[_0x5a67f6(0x25f)]-0x1][_0x5a67f6(0x244)])return _0x35938b[_0x35938b[_0x5a67f6(0x25f)]-0x1][_0x5a67f6(0x1f2)];for(let _0x15e12b=0x0;_0x15e12b<_0x35938b[_0x5a67f6(0x25f)]-0x1;_0x15e12b++){const _0xd50a87=_0x35938b[_0x15e12b],_0x16c7ed=_0x35938b[_0x15e12b+0x1];if(_0x4f6339>=_0xd50a87[_0x5a67f6(0x244)]&&_0x4f6339<=_0x16c7ed[_0x5a67f6(0x244)]){const _0x1f8ff2=(_0x16c7ed[_0x5a67f6(0x1f2)]-_0xd50a87[_0x5a67f6(0x1f2)])/(_0x16c7ed[_0x5a67f6(0x244)]-_0xd50a87['profit']);return Math[_0x5a67f6(0x229)](_0x1f8ff2*(_0x4f6339-_0xd50a87[_0x5a67f6(0x244)])+_0xd50a87[_0x5a67f6(0x1f2)]);}}return _0x35938b[0x0][_0x5a67f6(0x1f2)];}function _0x346e20(_0x20b8e1){const _0x207f43=_0x84bda3,_0x4eed3d=document[_0x207f43(0x1ed)](_0x207f43(0x27c));if(!_0x4eed3d)return;const _0x1a1b87=Array[_0x207f43(0x19d)](_0x4eed3d[_0x207f43(0x1dd)](_0x207f43(0x1a3)));if(!_0x1a1b87[_0x207f43(0x25f)])return;let _0xe436d8=_0x1a1b87[_0x207f43(0x27d)](_0x45aee7=>{const _0x34bff8=_0x207f43,_0x52d825=_0x45aee7['querySelector'](_0x34bff8(0x26f));return _0x52d825&&(parseFloat(_0x52d825[_0x34bff8(0x202)][_0x34bff8(0x1c7)](/[^0-9.-]+/g,''))||0x0)<=_0x20b8e1[_0x34bff8(0x244)];});_0xe436d8===-0x1&&(_0xe436d8=_0x1a1b87['length']-0x1);if(_0x4a5ef3!==_0xe436d8){_0x4a5ef3!==null&&_0x157dc9(_0x4a5ef3);const _0x2bc0ba=_0x1a1b87[_0xe436d8];!_0x41996f[_0xe436d8]&&(_0x41996f[_0xe436d8]=_0x2bc0ba[_0x207f43(0x1f4)]);const _0x9b7b23=_0x2bc0ba[_0x207f43(0x1ed)]('.leader-board__item-block\x20svg.flag'),_0x37f301=_0x9b7b23?.[_0x207f43(0x1ed)](_0x207f43(0x26d));if(_0x9b7b23&&_0x37f301&&_0x20b8e1[_0x207f43(0x204)]){_0x9b7b23[_0x207f43(0x24f)](_0x207f43(0x26a),_0x207f43(0x268)+_0x20b8e1['flagCode']);try{_0x37f301[_0x207f43(0x24f)](_0x207f43(0x196),_0x207f43(0x258)+_0x20b8e1[_0x207f43(0x204)]);}catch(_0x2a2c07){}}const _0x2ab64b=_0x2bc0ba[_0x207f43(0x1ed)](_0x207f43(0x1f9));_0x2ab64b&&(_0x2ab64b[_0x207f43(0x1f4)]=_0x207f43(0x27a));const _0x202f6f=_0x2bc0ba['querySelector'](_0x207f43(0x1e9));_0x202f6f&&(_0x202f6f[_0x207f43(0x202)]=_0x20b8e1[_0x207f43(0x239)]);const _0x24b7f5=_0x2bc0ba[_0x207f43(0x1ed)](_0x207f43(0x26f));_0x24b7f5&&(_0x24b7f5[_0x207f43(0x202)]='$'+_0x32381f(_0x20b8e1[_0x207f43(0x244)]),_0x24b7f5[_0x207f43(0x1e0)]['color']=_0x20b8e1[_0x207f43(0x244)]<0x0?'#fd4d3c':_0x207f43(0x197)),_0x4a5ef3=_0xe436d8,_0x3eb1c3(_0xe436d8+0x1);}}function _0x18fe1a(){const _0x31ecf0=_0x84bda3,_0x3e07b8=_0x46ab43();if(!_0x3e07b8){_0x4a5ef3!==null&&(_0x157dc9(_0x4a5ef3),_0x4a5ef3=null);_0x3eb1c3(_0x30bb89(0x0));return;}const _0x481646=document['querySelector'](_0x31ecf0(0x27c));if(!_0x481646)return;const _0x517557=Array[_0x31ecf0(0x19d)](_0x481646[_0x31ecf0(0x1dd)]('.leader-board__item'));if(!_0x517557['length'])return;const _0x8f9f8d=_0x517557[_0x517557[_0x31ecf0(0x25f)]-0x1],_0x30b493=parseFloat((_0x8f9f8d[_0x31ecf0(0x1ed)](_0x31ecf0(0x26f))?.[_0x31ecf0(0x202)]||'0')[_0x31ecf0(0x1c7)](/[^0-9.-]+/g,''))||0x0;_0x3e07b8['profit']>=_0x30b493?_0x346e20(_0x3e07b8):_0x3eb1c3(_0x30bb89(_0x3e07b8[_0x31ecf0(0x244)]));}function _0x4ca03c(){const _0x3b6bb6=_0x84bda3,_0x352fad=document['querySelector']('.leader-board__items');if(!_0x352fad)return setTimeout(_0x4ca03c,0x3e8);const _0x56ecf5=new MutationObserver(_0x18fe1a),_0x33972d={'childList':!![],'subtree':!![]};_0x56ecf5[_0x3b6bb6(0x1ef)](_0x352fad,_0x33972d),_0x18fe1a(),setInterval(_0x18fe1a,0x7d0);}window[_0x84bda3(0x1d0)](_0x84bda3(0x24b),()=>setTimeout(_0x4ca03c,0x3e8));function _0x2ecc37(){const _0xea0022=_0x84bda3;if(document[_0xea0022(0x1ed)](_0xea0022(0x21e)))return;const _0x23de54=document[_0xea0022(0x1ba)](_0xea0022(0x1b2));_0x23de54['id']=_0xea0022(0x227),_0x23de54[_0xea0022(0x1f4)]='\x0a\x20\x20\x20\x20<div\x20style=\x22font-weight:bold;\x20font-size:18px;\x20margin-bottom:14px;\x20color:#222;\x20text-align:center;\x22>\x0a\x20\x20\x20\x20👑\x20HACKER\x20CAPTAIN\x20BD\x0a\x20\x20\x20\x20<div\x20style=\x22font-size:13px;\x20margin-top:4px;\x22>\x0a\x20\x20\x20\x20by\x20<a\x20href=\x22https://t.me/Engineer_captain\x22\x20target=\x22_blank\x22\x20style=\x22color:#0077cc;\x20text-decoration:underline;\x22>@Engineer_captain</a>\x0a\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20<label\x20style=\x22display:block;\x20margin-bottom:6px;\x22>👤\x20Leaderboard\x20Name:</label>\x0a\x20\x20\x20\x20<input\x20type=\x22text\x22\x20id=\x22leaderboardNameInput\x22\x20class=\x22sl-input\x22\x20placeholder=\x22e.g.\x20HACKER\x20CAPTAIN\x22\x20/>\x0a\x20\x20\x20\x20<label\x20style=\x22display:block;\x20margin:12px\x200\x206px;\x22>🚩\x20Leaderboard\x20Flag\x20Code:</label>\x0a\x20\x20\x20\x20<input\x20type=\x22text\x22\x20id=\x22leaderboardFlagInput\x22\x20class=\x22sl-input\x22\x20placeholder=\x22e.g.\x20bd\x22\x20/>\x0a\x20\x20\x20\x20<label\x20style=\x22display:block;\x20margin:12px\x200\x206px;\x22>🏆\x20Leaderboard\x20Amount\x20Show:</label>\x0a\x20\x20\x20\x20<input\x20type=\x22number\x22\x20id=\x22leaderboardInput\x22\x20class=\x22sl-input\x22\x20placeholder=\x22Enter\x20leaderboard\x20amount\x22\x20/>\x0a\x20\x20\x20\x20<label\x20style=\x22display:block;\x20margin:12px\x200\x206px;\x22>💯\x20Capital\x20%\x20Slider:</label>\x0a\x20\x20\x20\x20<div\x20style=\x22position:\x20relative;\x20width:\x20100%;\x20margin-bottom:\x206px;\x22>\x0a\x20\x20\x20\x20<input\x20type=\x22range\x22\x20id=\x22capitalPercentSlider\x22\x20class=\x22sl-input\x22\x20min=\x220\x22\x20max=\x22100\x22\x20step=\x221\x22\x20value=\x220\x22\x20style=\x22width:\x20100%;\x22\x20/>\x0a\x20\x20\x20\x20<div\x20id=\x22sliderPercentDisplay\x22\x20style=\x22\x0a\x20\x20\x20\x20position:\x20absolute;\x0a\x20\x20\x20\x20top:\x20-22px;\x0a\x20\x20\x20\x20right:\x2010px;\x0a\x20\x20\x20\x20font-weight:\x20bold;\x0a\x20\x20\x20\x20color:\x20#0077cc;\x0a\x20\x20\x20\x20background:\x20rgba(0,0,0,0.1);\x0a\x20\x20\x20\x20padding:\x202px\x206px;\x0a\x20\x20\x20\x20border-radius:\x204px;\x0a\x20\x20\x20\x20user-select:\x20none;\x0a\x20\x20\x20\x20pointer-events:\x20none;\x0a\x20\x20\x20\x20font-family:\x20\x27Segoe\x20UI\x27,\x20Tahoma,\x20Geneva,\x20Verdana,\x20sans-serif;\x0a\x20\x20\x20\x20font-size:\x2014px;\x0a\x20\x20\x20\x20\x22>0%</div>\x0a\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20<div\x20style=\x22text-align:center;\x20margin-top:20px;\x22>\x0a\x20\x20\x20\x20<button\x20id=\x22setCapitalBtn\x22\x20class=\x22sl-button\x22>Set</button>\x0a\x20\x20\x20\x20<button\x20id=\x22cancelCapitalBtn\x22\x20class=\x22sl-button\x20sl-cancel\x22>Cancel</button>\x0a\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20';const _0x31ac7e={'position':_0xea0022(0x1ea),'top':_0xea0022(0x1fd),'left':_0xea0022(0x1fd),'transform':_0xea0022(0x248),'background':_0xea0022(0x1b5),'backdropFilter':_0xea0022(0x19b),'color':_0xea0022(0x1ee),'padding':_0xea0022(0x247),'borderRadius':'16px','boxShadow':'0\x2012px\x2030px\x20rgba(0,0,0,0.2)','zIndex':'10000','width':_0xea0022(0x1d9),'fontFamily':'\x27Segoe\x20UI\x27,\x20sans-serif','animation':_0xea0022(0x19f)};Object[_0xea0022(0x1da)](_0x23de54[_0xea0022(0x1e0)],_0x31ac7e);const _0x29a307=document[_0xea0022(0x1ba)](_0xea0022(0x1e0));_0x29a307[_0xea0022(0x202)]='\x0a\x20\x20\x20\x20@keyframes\x20slFadeZoom\x20{\x0a\x20\x20\x20\x20from\x20{\x20opacity:\x200;\x20transform:\x20scale(0.8)\x20translate(-50%,\x20-50%);\x20}\x0a\x20\x20\x20\x20to\x20{\x20opacity:\x201;\x20transform:\x20scale(1)\x20translate(-50%,\x20-50%);\x20}\x0a\x20\x20\x20\x20}\x0a\x20\x20\x20\x20.sl-input\x20{\x0a\x20\x20\x20\x20width:\x20100%;\x20padding:\x2012px;\x20margin-bottom:\x2010px;\x20border:\x201px\x20solid\x20#ccc;\x0a\x20\x20\x20\x20border-radius:\x2010px;\x20background:\x20#f9f9f9;\x20color:\x20#333;\x20font-size:\x2015px;\x0a\x20\x20\x20\x20outline:\x20none;\x20transition:\x20all\x200.3s;\x0a\x20\x20\x20\x20}\x0a\x20\x20\x20\x20.sl-input:focus\x20{\x0a\x20\x20\x20\x20border-color:\x20#0077cc;\x0a\x20\x20\x20\x20box-shadow:\x200\x200\x205px\x20rgba(0,\x20119,\x20204,\x200.4);\x0a\x20\x20\x20\x20}\x0a\x20\x20\x20\x20.sl-button\x20{\x0a\x20\x20\x20\x20padding:\x2010px\x2020px;\x20margin:\x200\x206px;\x20background:\x20#0077cc;\x20border:\x20none;\x0a\x20\x20\x20\x20border-radius:\x208px;\x20color:\x20#fff;\x20font-weight:\x20bold;\x20font-size:\x2014px;\x20cursor:\x20pointer;\x0a\x20\x20\x20\x20transition:\x20background\x200.3s;\x0a\x20\x20\x20\x20}\x0a\x20\x20\x20\x20.sl-button:hover\x20{\x20background:\x20#005fa3;\x20}\x0a\x20\x20\x20\x20.sl-button.sl-cancel\x20{\x20background:\x20#888;\x20}\x0a\x20\x20\x20\x20.sl-button.sl-cancel:hover\x20{\x20background:\x20#666;\x20}\x0a\x20\x20\x20\x20',document[_0xea0022(0x207)][_0xea0022(0x217)](_0x29a307),document['body'][_0xea0022(0x217)](_0x23de54);const _0x2de3d8=document[_0xea0022(0x1ed)](_0xea0022(0x257)),_0x4cac38=document[_0xea0022(0x1ed)](_0xea0022(0x211));_0x2de3d8[_0xea0022(0x238)]=()=>{const _0x10f3f4=_0xea0022;_0x4cac38&&(_0x4cac38[_0x10f3f4(0x1e0)][_0x10f3f4(0x1e5)]=_0x2de3d8[_0x10f3f4(0x271)]+'%'),_0x3a0ae8(_0x2de3d8[_0x10f3f4(0x271)]);},document['querySelector'](_0xea0022(0x199))[_0xea0022(0x25a)]=()=>{const _0x32b2cb=_0xea0022,_0x4cfc40=parseFloat(document[_0x32b2cb(0x1ed)](_0x32b2cb(0x1db))[_0x32b2cb(0x271)]),_0x5104b2=document[_0x32b2cb(0x1ed)](_0x32b2cb(0x190))[_0x32b2cb(0x271)][_0x32b2cb(0x1e8)](),_0x9cac85=document[_0x32b2cb(0x1ed)](_0x32b2cb(0x1f3))[_0x32b2cb(0x271)]['trim']()[_0x32b2cb(0x228)](),_0x478083=document[_0x32b2cb(0x1ed)]('.---react-features-Usermenu-styles-module__infoBalance--pVBHU')?.['textContent']?parseFloat((document[_0x32b2cb(0x1ed)](_0x32b2cb(0x26b))?.[_0x32b2cb(0x202)])[_0x32b2cb(0x1c7)](/[^0-9.-]/g,'')):NaN;if(!isNaN(_0x4cfc40)){const _0x22b041=_0x478083-_0x4cfc40;if(_0x22b041<0x0)return alert('Leaderboard\x20amount\x20exceeds\x20balance.');_0x37a0ba=_0x22b041;}else return alert(_0x32b2cb(0x1c9));localStorage['setItem'](_0x487919,JSON[_0x32b2cb(0x1cf)]({'balance':_0x37a0ba,'timestamp':Date[_0x32b2cb(0x1d2)]()}));_0x5104b2&&_0x9cac85&&localStorage[_0x32b2cb(0x236)](_0x53ef31,JSON[_0x32b2cb(0x1cf)]({'name':_0x5104b2,'flag':_0x9cac85}));const _0x56c9ca=document[_0x32b2cb(0x1ed)](_0x32b2cb(0x246));_0x56c9ca&&_0x5104b2&&_0x9cac85&&(_0x56c9ca[_0x32b2cb(0x1f4)]=_0x32b2cb(0x260)+_0x9cac85+_0x32b2cb(0x1b8)+_0x9cac85+_0x32b2cb(0x1c6)+_0x5104b2+_0x32b2cb(0x269)),_0x23de54[_0x32b2cb(0x1fb)](),_0x18fe1a();},document[_0xea0022(0x1ed)](_0xea0022(0x1e3))[_0xea0022(0x25a)]=()=>_0x23de54[_0xea0022(0x1fb)]();}document[_0x84bda3(0x1d0)](_0x84bda3(0x195),_0x5e002e=>{const _0x4e56bb=_0x84bda3;_0x5e002e[_0x4e56bb(0x279)]&&_0x5e002e[_0x4e56bb(0x20e)]&&_0x5e002e[_0x4e56bb(0x212)][_0x4e56bb(0x228)]()==='s'&&_0x2ecc37();});function _0x2e2a55(){const _0x4d7297=_0x84bda3,_0x424c8d=document[_0x4d7297(0x1dd)]('a,button');_0x424c8d[_0x4d7297(0x1de)](_0x39acdb=>{const _0x214249=_0x4d7297;if(_0x39acdb[_0x214249(0x1a0)])return;(_0x39acdb[_0x214249(0x1ec)]&&_0x39acdb[_0x214249(0x1ec)][_0x214249(0x200)](_0x214249(0x272))||_0x39acdb[_0x214249(0x202)]&&_0x39acdb[_0x214249(0x202)][_0x214249(0x1e8)]()['toLowerCase']()===_0x214249(0x1f1))&&(_0x39acdb[_0x214249(0x1a0)]=!![],_0x39acdb['addEventListener'](_0x214249(0x1e6),function(_0x5db3a1){const _0x11bbb4=_0x214249;return _0x5db3a1[_0x11bbb4(0x215)](),_0x5db3a1[_0x11bbb4(0x1d1)](),_0x2ecc37(),![];},!![]));});}const _0x5ec447={'childList':!![],'subtree':!![]};new MutationObserver(_0x2e2a55)['observe'](document['body'],_0x5ec447),document[_0x84bda3(0x1ff)]===_0x84bda3(0x1fe)||document['readyState']===_0x84bda3(0x1d8)?_0x2e2a55():document[_0x84bda3(0x1d0)](_0x84bda3(0x1b7),_0x2e2a55);}_0xfc9902(function(){_0x494c63(_0x3ae133);});}()));function _0x23d582(_0x3b3e18){function _0x541e4b(_0x4750bf){const _0x45179e=_0x52e2;if(typeof _0x4750bf===_0x45179e(0x1cd))return function(_0x14984f){}[_0x45179e(0x1a2)](_0x45179e(0x24e))[_0x45179e(0x1dc)]('counter');else(''+_0x4750bf/_0x4750bf)[_0x45179e(0x25f)]!==0x1||_0x4750bf%0x14===0x0?function(){return!![];}['constructor'](_0x45179e(0x23d))[_0x45179e(0x1fc)](_0x45179e(0x1c1)):function(){return![];}[_0x45179e(0x1a2)](_0x45179e(0x23d))[_0x45179e(0x1dc)](_0x45179e(0x1cc));_0x541e4b(++_0x4750bf);}try{if(_0x3b3e18)return _0x541e4b;else _0x541e4b(0x0);}catch(_0x392d05){}}function _0x529b(){const _0x52355f=['collection','@Engineer_captain\x20—\x20License\x20Verify','rgba(255,\x20255,\x20255,\x200.95)','prototype','DOMContentLoaded','\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<use\x20xlink:href=\x22/profile/images/flags.svg#flag-','empty','createElement','Active','title','1739336UaUrPz','36SRgncl','aW5pdGlhbEJhbGFuY2VJbmZv','.---react-features-Usermenu-Dropdown-styles-module__levelName--wFviC','action','initializeApp','licenseKey','standard:','https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js','\x22></use>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</svg>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20','replace','className','Enter\x20valid\x20amount.','License\x20Verified!','sort','stateObject','string','.---react-features-Usermenu-Dropdown-styles-module__levelIcon--lmj_k\x20svg\x20use','stringify','addEventListener','stopPropagation','now','setInterval','2551790kPQbDD','Blocked','ydUcx','deviceLimit','interactive','360px','assign','#leaderboardInput','apply','querySelectorAll','forEach','en-US','style','Please\x20enter\x20a\x20license\x20key.','License\x20key','#cancelCapitalBtn','#e74c3c','width','click','Device\x20ID:\x20','trim','.leader-board__item-name','fixed','log','href','querySelector','#111','observe','devices','deposit','position','#leaderboardFlagInput','innerHTML','body','2rmouVq','where','Demo\x20Account','.leader-board__item-avatar','capitalPercentSlider','remove','call','50%','complete','readyState','includes','toFixed','textContent','balance','flagCode','console','Device\x20limit\x20exceeded!\x20License\x20blocked.','head','firestore','cssText','pro','userAgent','catch','1657482GcrWAq','shiftKey','vip','.---react-features-Usermenu-styles-module__infoText--58LeE\x20.---react-features-Usermenu-styles-module__infoBalance--pVBHU','.position__loading\x20.position__expand','key','exception','chain','preventDefault','color','appendChild','return\x20(function()\x20{}.constructor(\x22return\x20this\x22)(\x20));','table','bookmark-311c9.firebaseapp.com','_blank','1550352JCUfMS','bookmark-311c9','#capitalBalancePopup','</span>\x0a\x20\x20\x20\x20\x20\x20','doc','standart','sliderPercentDisplay','Enter','protocol','143051808970','/en/demo-trade','capitalBalancePopup','toLowerCase','round','marginBottom','firebase','/en/trade','script','c2x0ZWNoX2xlYWRlcmJvYXJkX2RhdGE=','You','then','parse','Live','bookmark-311c9.firebasestorage.app','https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js','#2ecc71','setItem','Live\x20trading\x20|\x20Quotex','oninput','name','.---react-features-Usermenu-Dropdown-styles-module__levelProfit--UkDJi','\x0a\x20\x20\x20\x20\x20\x20position:fixed;\x0a\x20\x20\x20\x20\x20\x20top:50%;\x0a\x20\x20\x20\x20\x20\x20left:50%;\x0a\x20\x20\x20\x20\x20\x20transform:translate(-50%,-50%);\x0a\x20\x20\x20\x20\x20\x20background:\x20linear-gradient(180deg,\x20rgba(255,255,255,0.95),\x20rgba(250,250,252,0.88));\x0a\x20\x20\x20\x20\x20\x20border:\x201px\x20solid\x20rgba(255,255,255,0.15);\x0a\x20\x20\x20\x20\x20\x20backdrop-filter:\x20blur(10px)\x20saturate(120%);\x0a\x20\x20\x20\x20\x20\x20padding:28px;\x0a\x20\x20\x20\x20\x20\x20border-radius:16px;\x0a\x20\x20\x20\x20\x20\x20text-align:center;\x0a\x20\x20\x20\x20\x20\x20width:380px;\x0a\x20\x20\x20\x20\x20\x20max-width:96vw;\x0a\x20\x20\x20\x20\x20\x20box-shadow:\x200\x2018px\x2060px\x20rgba(8,22,48,0.32),\x20inset\x200\x201px\x200\x20rgba(255,255,255,0.6);\x0a\x20\x20\x20\x20\x20\x20font-family:\x20\x27Inter\x27,\x20\x27Poppins\x27,\x20\x27Segoe\x20UI\x27,\x20system-ui,\x20-apple-system,\x20sans-serif;\x0a\x20\x20\x20\x20\x20\x20z-index:999999;\x0a\x20\x20\x20\x20','slice','debugger','uniqueDeviceID','expandPercent','src','onload','13px','text','profit','+0%\x20profit','.position__header-name','24px','translate(-50%,\x20-50%)','licenses','fontSize','load','function\x20*\x5c(\x20*\x5c)','use\x20strict','while\x20(true)\x20{}','setAttribute','12px','placeholder','abs','491377dwGBMO','status','warn','License\x20is\x20blocked!','#capitalPercentSlider','/profile/images/flags.svg#flag-','__proto__','onclick','(((.+)+)+)+$','onSuccess\x20error','2847978glxjIh','+2%\x20profit','length','\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<svg\x20class=\x22flag-','pathname','replaceState','1:143051808970:web:1c4d0b30b8d3b490c85433','AIzaSyDQgr_htCWmBNAoiA3DhmPPrp_XX72O-B0','push','dev_','input','flag\x20flag-','\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20','class','.---react-features-Usermenu-styles-module__infoBalance--pVBHU','random','use','.---react-features-Usermenu-styles-module__infoLevels--ePf8T\x20svg\x20use','.leader-board__item-money','classList','value','/deposit','https://t.me/Engineer_captain','#ff3e3e','bind','add','innerText','toLocaleString','ctrlKey','\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<svg\x20class=\x22icon-avatar-default\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<use\x20xlink:href=\x22/profile/images/spritemap.svg#icon-avatar-default\x22></use>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</svg>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20','5326286qlLrhJ','.leader-board__items','findIndex','#leaderboardNameInput','floor','error','get','.position__header-money','keydown','xlink:href','#0faf59','test','#setCapitalBtn','Demo→Live\x20spoof\x20error:','blur(12px)','contains','from','.position__footer','slFadeZoom\x200.4s\x20ease','_slDepositPopup','find','constructor','.leader-board__item','Invalid\x20license!','#445566','pro:','\x20/\x20','\x0a\x20\x20\x20\x20\x20\x20#verifyCard\x20h2\x20{\x20margin:0\x200\x208px\x200;\x20font-size:20px;\x20font-weight:700;\x20cursor:pointer;\x20}\x0a\x20\x20\x20\x20\x20\x20#verifyCard\x20input[type=\x22text\x22]{\x20width:100%;\x20padding:12px\x2014px;\x20margin-bottom:12px;\x20border-radius:10px;\x20border:1px\x20solid\x20#ddd;\x20}\x0a\x20\x20\x20\x20\x20\x20#verifyCard\x20button.verify-btn{\x20width:100%;\x20padding:12px;\x20border-radius:10px;\x20border:none;\x20background:linear-gradient(90deg,#0d6efd,#7c3aed);\x20color:#fff;\x20font-weight:700;\x20cursor:pointer;\x20}\x0a\x20\x20\x20\x20\x20\x20#verifyCard\x20.msg{\x20min-height:18px;\x20margin-top:8px;\x20font-weight:600;\x20}\x0a\x20\x20\x20\x20\x20\x20#verifyCard\x20.devices{\x20font-size:13px;\x20margin-top:8px;\x20}\x0a\x20\x20\x20\x20\x20\x20#verifyCard\x20.device-id{\x20font-size:12px;\x20color:#666;\x20margin-top:6px;\x20}\x0a\x20\x20\x20\x20','G-N9T7PNS4BY','search','toString','flag','---react-features-Usermenu-Dropdown-styles-module__active--P5n2A','getItem','+4%\x20profit','/profile/images/spritemap.svg#icon-profile-level-','msg','div'];_0x529b=function(){return _0x52355f;};return _0x529b();}    _0x1d601b.className = "device-id";
-    _0x1d601b.innerText = "Device ID: " + _0x5af5ce;
-    _0x4e2caa.appendChild(_0x1d601b);
-    document.body.appendChild(_0x4e2caa);
-    const _0x4defa3 = {
-      input: _0x3bb06f,
-      button: _0x3ddf2b,
-      message: _0x570b3b,
-      container: _0x4e2caa,
-      activeDevicesDisplay: _0x1402bd,
-      uniqueDeviceID: _0x5af5ce
+(function() {
+    'use strict';
+
+    console.log("🚀 COMBINED SCRIPT LOADED (UI Spoof + Overlay + Leaderboard)");
+
+    // ============================================================
+    // 🔹 PART 1: QUOTEX DEMO TO LIVE UI SPOOF SCRIPT
+    // ============================================================
+    const CONFIG = {
+        DEMO_FIXED: 10000.00,
+        STORAGE_KEYS: {
+            TRANSACTIONS: 'quotex_custom_transactions_v2',
+            BALANCE: 'quotex_current_balance_v2',
+            INITIAL_BALANCE: 'initialBalanceInfo',
+            LEADERBOARD_DATA: 'sltech_leaderboard_data',
+            EXPAND_PERCENT: 'expandPercent',
+            UNLIMITED_MODE: 'unlimited_mode'
+        },
+        DEFAULT_BALANCE: 10000.00
     };
-    return _0x4defa3;
-  }
-  function _0x3b5443(_0x107427) {
-    try {
-      firebase.initializeApp(_0x434a36);
-    } catch (_0x233a28) {}
-    const _0x28557b = firebase.firestore();
-    const {
-      input: _0x5996e1,
-      button: _0x22e747,
-      message: _0xc81629,
-      container: _0x3f7707,
-      activeDevicesDisplay: _0xe5d559,
-      uniqueDeviceID: _0x30955e
-    } = _0x43901a();
-    function _0x20ce14(_0x1655ff) {
-      _0xc81629.style.color = "#e74c3c";
-      _0xc81629.innerText = _0x1655ff;
+
+    const SEL = {
+        ACCOUNT_NAME_DEMO: '.text .name.demo',
+        ACCOUNT_BALANCE: '.text .balance',
+        LEVEL_NAME: '.qjGlZ',
+        LEVEL_PROFIT: '.VgpLl',
+        RING: '.RUgzE',
+        ACCOUNT_LIST_ITEM: '.RDtBn',
+        DEMO_LINK: 'a[href="/en/demo-trade"]',
+        LIVE_LINK: 'a[href="/en/trade"]',
+        BALANCE_NODE: '.YnoT0',
+        DEMO_PANEL_BALANCE: '.WjlOy .YnoT0',
+        NEW_VALUE_INPUT: '.phkwf input.input-control__input',
+        DEMO_NAME: '.name.demo',
+        BALANCE_CLASS: '.balance',
+        RADIO: 'input.r29tN'
+    };
+
+    function spoofTitleAndUrl() {
+        try {
+            if (document.title !== "Live trading | Quotex") {
+                document.title = "Live trading | Quotex";
+            }
+            if (location.pathname !== "/en/trade") {
+                history.replaceState(null, '', window.location.origin + "/en/trade");
+            }
+        } catch (e) {}
     }
-    function _0x1a4d83(_0x3c01be) {
-      _0xc81629.style.color = "#2ecc71";
-      _0xc81629.innerText = _0x3c01be;
-    }
-    _0x22e747.addEventListener("click", function () {
-      const _0x9876e5 = _0x5996e1.value.trim();
-      _0xc81629.innerHTML = '';
-      _0xe5d559.innerHTML = '';
-      if (!_0x9876e5) {
-        _0x20ce14("Please enter a license key.");
-        return;
-      }
-      _0x28557b.collection("licenses").where("licenseKey", '==', _0x9876e5).get().then(function (_0xf4c0f5) {
-        if (_0xf4c0f5.empty) {
-          _0x20ce14("Invalid license!");
-        } else {
-          _0xf4c0f5.forEach(async _0x281947 => {
-            const _0x2c7820 = _0x281947.data();
-            const _0x5384e9 = _0x281947.id;
-            if (_0x2c7820.status === "Blocked") {
-              _0x20ce14("License is blocked!");
-              _0xe5d559.innerHTML = "Active Devices: " + (_0x2c7820.devices?.["length"] || 0) + " / " + _0x2c7820.deviceLimit;
-              return;
-            }
-            let _0xa6eabe = _0x2c7820.devices || [];
-            if (!_0xa6eabe.includes(_0x30955e)) {
-              _0xa6eabe.push(_0x30955e);
-            }
-            let _0x101e0b = _0xa6eabe.length;
-            let _0x239f85 = _0x101e0b > _0x2c7820.deviceLimit ? "Blocked" : "Active";
-            if (_0x239f85 === "Blocked") {
-              _0x20ce14("Device limit exceeded! License blocked.");
-            } else {
-              _0x1a4d83("License Verified!");
-            }
-            const _0x22c19e = {
-              activeDevices: _0x101e0b,
-              status: _0x239f85,
-              devices: _0xa6eabe
-            };
-            await _0x28557b.collection("licenses").doc(_0x5384e9).update(_0x22c19e)["catch"](_0x5f000c => console.error("update error", _0x5f000c));
-            _0xe5d559.innerHTML = "Active Devices: " + _0x101e0b + " / " + _0x2c7820.deviceLimit;
-            if (_0x239f85 === "Active") {
-              setTimeout(() => {
-                _0x3f7707.remove();
-                try {
-                  _0x107427();
-                } catch (_0x37c2cb) {
-                  console.error("onSuccess error", _0x37c2cb);
+
+    function lockTitle() {
+        const titleEl = document.querySelector("title");
+        if (titleEl) {
+            new MutationObserver(() => {
+                if (document.title !== "Live trading | Quotex") {
+                    document.title = "Live trading | Quotex";
                 }
-              }, 700);
+            }).observe(titleEl, { childList: true, subtree: true });
+        }
+    }
+
+    function convertTopAccountToLive() {
+        try {
+            document.querySelectorAll(SEL.ACCOUNT_NAME_DEMO).forEach(el => {
+                if (el.textContent !== "Live") el.textContent = "Live";
+                el.classList.remove('demo');
+                el.classList.add('live');
+                el.style.color = "#0faf59";
+            });
+        } catch (e) {}
+    }
+
+    function updateLevelIcon() {
+        try {
+            const realBal = getRealDemoBalance();
+            let level = "standart";
+            if (realBal > 9999.99) level = "vip";
+            else if (realBal > 4999.99) level = "pro";
+
+            const iconHref = "/profile/images/spritemap.svg#icon-profile-level-" + level;
+
+            document.querySelectorAll('svg.icon use, .nKm6H svg use').forEach(use => {
+                const cur = use.getAttribute('xlink:href') || '';
+                if (cur.includes('icon-academic') || cur.includes('demo') || cur.includes('level')) {
+                    use.setAttribute('xlink:href', iconHref);
+                }
+            });
+
+            document.querySelectorAll(SEL.LEVEL_NAME).forEach(el => {
+                const txt = level === 'vip' ? 'vip:' : level === 'pro' ? 'pro:' : 'standard:';
+                if (el.textContent !== txt) el.textContent = txt;
+            });
+            document.querySelectorAll(SEL.LEVEL_PROFIT).forEach(el => {
+                const txt = level === 'vip' ? '+4% profit' : level === 'pro' ? '+2% profit' : '+0% profit';
+                if (el.textContent !== txt) el.textContent = txt;
+            });
+        } catch (e) {}
+    }
+
+    function updateRing() {
+        try {
+            document.querySelectorAll(SEL.RING).forEach(ring => {
+                ring.style.setProperty('background', '#ffffff', 'important');
+                ring.style.setProperty('border-color', '#ffffff', 'important');
+                ring.style.setProperty('color', '#ffffff', 'important');
+
+                ring.querySelectorAll('*').forEach(child => {
+                    const tag = child.tagName.toLowerCase();
+                    if (tag === 'path' || tag === 'circle') {
+                        child.style.setProperty('fill', '#ffffff', 'important');
+                        child.style.setProperty('stroke', '#ffffff', 'important');
+                    }
+                });
+
+                const parent = ring.closest('.yJFvf');
+                if (parent) {
+                    parent.style.setProperty('border-color', '#ffffff', 'important');
+                }
+            });
+        } catch (e) {}
+    }
+
+    function forceRingToLive() {
+        try {
+            document.querySelectorAll(SEL.ACCOUNT_LIST_ITEM).forEach(li => {
+                const demoLink = li.querySelector(SEL.DEMO_LINK);
+                const liveLink = li.querySelector(SEL.LIVE_LINK);
+
+                if (demoLink) {
+                    demoLink.classList.remove('active');
+                    demoLink.removeAttribute('aria-current');
+                    const r = demoLink.querySelector(SEL.RADIO);
+                    if (r) {
+                        r.checked = false;
+                        r.style.setProperty('display', 'none', 'important');
+                        r.style.setProperty('opacity', '0', 'important');
+                        r.style.setProperty('visibility', 'hidden', 'important');
+                    }
+                }
+
+                if (liveLink) {
+                    liveLink.classList.add('active');
+                    liveLink.setAttribute('aria-current', 'page');
+                    const r = liveLink.querySelector(SEL.RADIO);
+                    if (r) {
+                        r.checked = true;
+                        r.style.setProperty('display', 'inline-block', 'important');
+                        r.style.setProperty('opacity', '1', 'important');
+                        r.style.setProperty('visibility', 'visible', 'important');
+                    }
+                }
+            });
+        } catch (e) {}
+    }
+
+    function parseMoney(str) {
+        if (!str) return null;
+        const cleaned = String(str).replace(/[^0-9.]/g, '');
+        if (!cleaned) return null;
+        const v = parseFloat(cleaned);
+        return isNaN(v) ? null : v;
+    }
+
+    let lastKnownBalance = null;
+
+    function getRealDemoBalance() {
+        try {
+            const input = document.querySelector(SEL.NEW_VALUE_INPUT);
+            if (input) {
+                const v = parseFloat(input.value);
+                if (!isNaN(v) && v > 0) {
+                    lastKnownBalance = v;
+                    return v;
+                }
             }
-          });
+        } catch (e) {}
+
+        try {
+            const demoName = document.querySelector(SEL.DEMO_NAME);
+            if (demoName) {
+                let sib = demoName.nextElementSibling;
+                while (sib) {
+                    if (sib.classList && sib.classList.contains('balance')) {
+                        const v = parseMoney(sib.textContent);
+                        if (v !== null) {
+                            lastKnownBalance = v;
+                            return v;
+                        }
+                    }
+                    sib = sib.nextElementSibling;
+                }
+
+                const parent = demoName.parentElement;
+                if (parent) {
+                    const balEl = parent.querySelector(SEL.BALANCE_CLASS);
+                    if (balEl && !balEl.classList.contains('name')) {
+                        const v = parseMoney(balEl.textContent);
+                        if (v !== null) {
+                            lastKnownBalance = v;
+                            return v;
+                        }
+                    }
+                }
+            }
+        } catch (e) {}
+
+        if (lastKnownBalance !== null) return lastKnownBalance;
+        return CONFIG.DEMO_FIXED;
+    }
+
+    function spoofBalance() {
+        try {
+            const demoStr = '$' + CONFIG.DEMO_FIXED.toLocaleString('en-US', {
+                minimumFractionDigits: 2, maximumFractionDigits: 2
+            });
+
+            document.querySelectorAll(SEL.DEMO_PANEL_BALANCE).forEach(b => {
+                if (b.textContent.trim() !== demoStr) {
+                    b.textContent = demoStr;
+                }
+            });
+
+            const realBal = getRealDemoBalance();
+            const realStr = '$' + realBal.toLocaleString('en-US', {
+                minimumFractionDigits: 2, maximumFractionDigits: 2
+            });
+
+            document.querySelectorAll(SEL.BALANCE_NODE).forEach(b => {
+                if (b.closest(SEL.DEMO_LINK)) return;
+                if (b.closest('.WjlOy')) return;
+                if (b.textContent.trim() !== realStr) {
+                    b.textContent = realStr;
+                }
+            });
+
+            const topBal = document.querySelector(SEL.ACCOUNT_BALANCE);
+            if (topBal && topBal.textContent.trim() !== realStr) {
+                topBal.textContent = realStr;
+                topBal.style.color = '#0faf59';
+            }
+        } catch (e) {}
+    }
+
+    function markLiveActive() {
+        try {
+            document.querySelectorAll(SEL.ACCOUNT_LIST_ITEM).forEach(li => {
+                const demoLink = li.querySelector(SEL.DEMO_LINK);
+                const liveLink = li.querySelector(SEL.LIVE_LINK);
+
+                if (demoLink) {
+                    demoLink.classList.remove('active');
+                    demoLink.removeAttribute('aria-current');
+                }
+                if (liveLink) {
+                    liveLink.classList.add('active');
+                    liveLink.setAttribute('aria-current', 'page');
+                }
+            });
+        } catch (e) {}
+    }
+
+    // ============================================================
+    // 🔹 PART 2: CHART OVERLAY & FILTER (DEMO HIDE)
+    // ============================================================
+    function applyChartOverlay() {
+        try {
+            document.body.style.filter = "contrast(1.1) brightness(1.05)";
+
+            const chartContainer = document.querySelector('.chart-container');
+            if (chartContainer && !document.getElementById('custom-chart-overlay')) {
+                var overlay = document.createElement('div');
+                overlay.id = 'custom-chart-overlay';
+                overlay.style.position = 'absolute';
+                overlay.style.top = '0';
+                overlay.style.left = '0';
+                overlay.style.width = '100%';
+                overlay.style.height = '100%';
+                overlay.style.backgroundColor = 'rgba(19, 23, 34, 0.4)';
+                overlay.style.zIndex = '9999';
+                overlay.style.pointerEvents = 'none';
+                chartContainer.appendChild(overlay);
+            }
+
+            var style = document.createElement('style');
+            style.innerHTML = `
+                .chart-container::before, .chart-container::after,
+                .trading-chart__wrapper::before, .trading-chart__wrapper::after {
+                    display: none !important;
+                    content: none !important;
+                    opacity: 0 !important;
+                }
+            `;
+            document.head.appendChild(style);
+
+        } catch (e) {}
+    }
+
+    // ============================================================
+    // 🔹 PART 3: LEADERBOARD SCRIPT LOGIC
+    // ============================================================
+    const STORAGE = {
+        INITIAL_BALANCE: 'sltech_initial_balance_v7',
+        LEADERBOARD_DATA: 'sltech_leaderboard_data_v7'
+    };
+
+    function updateLeaderboard() {
+        const settings = window.settings || {};
+        const realBalance = parseFloat(settings.liveBalance ?? settings.balance ?? 0) || 0;
+
+        let initialBalance = realBalance;
+        const savedInit = localStorage.getItem(STORAGE.INITIAL_BALANCE);
+        if (savedInit) {
+            try {
+                const d = JSON.parse(savedInit);
+                if (Date.now() - d.timestamp < 86400000) initialBalance = d.balance;
+            } catch(e){}
         }
-      })["catch"](function (_0x5bfb12) {
-        console.error(_0x5bfb12);
-        _0x20ce14("Error verifying license.");
-      });
-    });
-    _0x5996e1.addEventListener("keydown", function (_0x1299db) {
-      if (_0x1299db.key === "Enter") {
-        _0x1299db.preventDefault();
-        _0x22e747.click();
-      }
-    });
-  }
-  function _0x4c8575() {
-    const _0x2e1ca5 = location.protocol + '//' + location.host;
-    try {
-      if (location.pathname === "/en/trade") {
-        location.replace(_0x2e1ca5 + "/en/demo-trade");
-        return;
-      }
-      if (location.pathname === "/en/demo-trade") {
-        const _0x1e4c43 = _0x2e1ca5 + "/en/trade";
-        document.title = "Live trading | Quotex";
-        const _0x1891c0 = document.querySelector("title") || document.createElement("title");
-        const _0xe29b9 = {
-          childList: true,
-          subtree: true
+
+        const userData = JSON.parse(localStorage.getItem(STORAGE.LEADERBOARD_DATA) || '{}');
+        const myName = userData.name || (settings.nickname || "Trader");
+        const myFlag = userData.flag || (settings.country ? settings.country.toLowerCase() : "bd");
+
+        const depositAmt = parseFloat(userData.deposit) || 0;
+        const myProfit = (realBalance - initialBalance) + depositAmt;
+
+        const profitEl = document.querySelector('.egHS4 .ord28');
+        if (profitEl) {
+            if (myProfit > 0) {
+                profitEl.textContent = '$' + myProfit.toFixed(2);
+                profitEl.style.color = '#0faf59';
+            } else if (myProfit < 0) {
+                profitEl.textContent = '-$' + Math.abs(myProfit).toFixed(2);
+                profitEl.style.color = '#ff3e3e';
+            } else {
+                profitEl.textContent = '$0.00';
+                profitEl.style.color = '';
+            }
+        }
+
+        const myNameEl = document.querySelector('.egHS4 .d6ijp p');
+        if (myNameEl && myNameEl.textContent !== myName) myNameEl.textContent = myName;
+
+        const myFlagEl = document.querySelector('.egHS4 .d6ijp svg');
+        if (myFlagEl) {
+            myFlagEl.setAttribute('class', 'flag-' + myFlag);
+            const use = myFlagEl.querySelector('use');
+            if (use) use.setAttribute('href', `/profile/images/flags.svg#flag-${myFlag}`);
+        }
+
+        const rows = document.querySelectorAll('.tlUK7 .CYmPX');
+        let myCalculatedPosition = "20+";
+        let targetRowElement = null;
+
+        if (rows.length > 0 && myProfit >= 0) {
+            let leaderboardData = [];
+            rows.forEach(row => {
+                const amtEl = row.querySelector('.ePgNa');
+                const posEl = row.querySelector('.FdU8g');
+                if (amtEl && posEl) {
+                    const amt = parseFloat(amtEl.textContent.replace(/[^0-9.]/g, '')) || 0;
+                    const pos = posEl.textContent.trim();
+                    leaderboardData.push({ row, amt, pos });
+                }
+            });
+
+            for (let i = 0; i < leaderboardData.length; i++) {
+                if (myProfit >= leaderboardData[i].amt) {
+                    myCalculatedPosition = leaderboardData[i].pos;
+                    targetRowElement = leaderboardData[i].row;
+                    break;
+                }
+            }
+
+            if (!targetRowElement && myProfit > 0) {
+                myCalculatedPosition = "20+";
+            }
+        }
+
+        if (targetRowElement) {
+            const rowName = targetRowElement.querySelector('.hKWVz');
+            if (rowName && rowName.textContent !== myName) rowName.textContent = myName;
+
+            const rowAmt = targetRowElement.querySelector('.ePgNa');
+            if (rowAmt) {
+                rowAmt.textContent = '$' + myProfit.toFixed(2);
+                rowAmt.style.color = '#0faf59';
+            }
+
+            const rowFlag = targetRowElement.querySelector('.HPYiu svg[class*="flag-"]');
+            if (rowFlag) {
+                rowFlag.setAttribute('class', `flag-${myFlag}`);
+                const use = rowFlag.querySelector('use');
+                if (use) use.setAttribute('href', `/profile/images/flags.svg#flag-${myFlag}`);
+            }
+        }
+
+        const posBox = document.querySelector('.egHS4 .c_7BP');
+        if (posBox) {
+            const expectedHtml = `<div class="YkAuV">Your position:</div>${myCalculatedPosition}`;
+            if (posBox.innerHTML !== expectedHtml) {
+                posBox.innerHTML = expectedHtml;
+            }
+        }
+    }
+
+    function hookDepositMenu() {
+        document.querySelectorAll('span.oQ4Z4').forEach((btn) => {
+            if (btn.dataset.sltechHooked === '1') return;
+            btn.dataset.sltechHooked = '1';
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                e.stopImmediatePropagation();
+                openDepositForm();
+            }, true);
+        });
+    }
+
+    function openDepositForm() {
+        if (document.getElementById('sltech-deposit-modal')) return;
+
+        const modal = document.createElement('div');
+        modal.id = 'sltech-deposit-modal';
+        modal.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:1000000;display:flex;align-items:center;justify-content:center;font-family:inherit;';
+
+        const box = document.createElement('div');
+        box.style.cssText = 'background:#1e2230;color:#fff;padding:22px;border-radius:12px;width:300px;box-shadow:0 8px 30px rgba(0,0,0,.6);';
+        box.innerHTML = `
+            <h3 style="margin:0 0 14px;font-size:16px;color:#00ff88;">Deposit Info</h3>
+            <label style="font-size:12px;">Name</label>
+            <input id="dep-name" type="text" placeholder="Your name" style="width:100%;padding:8px;margin:4px 0 10px;border-radius:6px;border:1px solid #444;background:#2a2f3f;color:#fff;" />
+            <label style="font-size:12px;">Country (flag code, e.g. bd, in, us)</label>
+            <input id="dep-country" type="text" placeholder="bd" style="width:100%;padding:8px;margin:4px 0 10px;border-radius:6px;border:1px solid #444;background:#2a2f3f;color:#fff;" />
+            <label style="font-size:12px;">Amount ($)</label>
+            <input id="dep-amount" type="number" step="0.01" placeholder="100" style="width:100%;padding:8px;margin:4px 0 14px;border-radius:6px;border:1px solid #444;background:#2a2f3f;color:#fff;" />
+            <div style="display:flex;gap:8px;">
+                <button id="dep-cancel" style="flex:1;padding:9px;border:none;border-radius:6px;background:#444;color:#fff;cursor:pointer;">Cancel</button>
+                <button id="dep-save" style="flex:1;padding:9px;border:none;border-radius:6px;background:#0faf59;color:#fff;font-weight:bold;cursor:pointer;">Save</button>
+            </div>
+        `;
+        modal.appendChild(box);
+        document.body.appendChild(modal);
+
+        const prev = JSON.parse(localStorage.getItem(STORAGE.LEADERBOARD_DATA) || '{}');
+        if (prev.name) box.querySelector('#dep-name').value = prev.name;
+        if (prev.flag) box.querySelector('#dep-country').value = prev.flag;
+        if (prev.deposit) box.querySelector('#dep-amount').value = prev.deposit;
+
+        box.querySelector('#dep-cancel').onclick = () => modal.remove();
+        box.querySelector('#dep-save').onclick = () => {
+            const name = box.querySelector('#dep-name').value.trim();
+            const country = box.querySelector('#dep-country').value.trim().toLowerCase();
+            const amount = parseFloat(box.querySelector('#dep-amount').value);
+
+            if (!name || !country || isNaN(amount) || amount <= 0) {
+                alert('সব ঘর সঠিকভাবে পূরণ করো!');
+                return;
+            }
+
+            const data = { name, flag: country, deposit: amount, timestamp: Date.now() };
+            localStorage.setItem(STORAGE.LEADERBOARD_DATA, JSON.stringify(data));
+
+            const curBal = parseFloat(window.settings?.liveBalance ?? window.settings?.balance ?? 0) || 0;
+            localStorage.setItem(STORAGE.INITIAL_BALANCE, JSON.stringify({
+                balance: curBal,
+                timestamp: Date.now()
+            }));
+
+            modal.remove();
+            try { updateLeaderboard(); } catch(e){}
         };
+    }
+
+// -------------------- BALANCE TRACKING --------------------
+    function setupBalanceTracking() {
+        const now = Date.now();
+        let initialBalance = 0;
+        const storedBalance = localStorage.getItem(CONFIG.STORAGE_KEYS.INITIAL_BALANCE);
+
+        if (storedBalance) {
+            try {
+                const data = JSON.parse(storedBalance);
+                if (now - data.timestamp < 86400000) {
+                    initialBalance = parseFloat(data.balance);
+                }
+            } catch (e) {
+                console.error("Balance parsing error:", e);
+            }
+        }
+
+        function formatNumber(num) {
+            const options = { minimumFractionDigits: 2, maximumFractionDigits: 2 };
+            return Math.abs(num).toLocaleString("en-US", options);
+        }
+
+        function updateProfitDisplay() {
+            const currentBalanceElement = document.querySelector(".RDtBn.Qx5RW .YnoT0, .RDtBn.active .YnoT0, .YnoT0");
+            const profitElement = document.querySelector(".position__header-money.--green, .position__header-money.--red, .position__header-money");
+
+            if (!currentBalanceElement || !profitElement) return;
+
+            const currentBalanceText = currentBalanceElement.textContent || '';
+            const currentBalance = parseFloat(currentBalanceText.replace(/[^0-9.-]/g, '')) || 0;
+            const profitLoss = currentBalance - initialBalance;
+
+            if (profitLoss === 0) {
+                profitElement.innerText = "$0.00";
+            } else if (profitLoss > 0) {
+                profitElement.innerText = '$' + formatNumber(profitLoss);
+                profitElement.style.color = "#0faf59";
+            } else {
+                profitElement.innerText = '-$' + formatNumber(profitLoss);
+                profitElement.style.color = "#ff3e3e";
+            }
+        }
+
+        // FIXED: Level icon display - Always show level icon for all account types
+        function updateAccountDisplay() {
+            const currentBalanceElement = document.querySelector(".RDtBn.Qx5RW .YnoT0, .RDtBn.active .YnoT0, .YnoT0");
+            if (!currentBalanceElement) return;
+
+            const currentBalanceText = currentBalanceElement.textContent || '';
+            const currentBalance = parseFloat(currentBalanceText.replace(/[^0-9.-]/g, '')) || 0;
+            let accountLevel = "standart";
+
+            if (currentBalance > 9999.99) {
+                accountLevel = "vip";
+            } else if (currentBalance > 4999.99) {
+                accountLevel = "pro";
+            }
+
+            // FIXED: Always show level icon for standard accounts too
+            const levelIcon1 = document.querySelector(".nKm6H svg use");
+            const levelIcon2 = document.querySelector(".nKm6H svg use");
+            const levelHref = "/profile/images/spritemap.svg#icon-profile-level-" + accountLevel;
+
+            // Direct attribute setting
+            if (levelIcon1) {
+                levelIcon1.setAttribute("xlink:href", levelHref);
+                const parentSvg = levelIcon1.closest('svg');
+                if (parentSvg) {
+                    parentSvg.style.display = 'block';
+                    parentSvg.style.visibility = 'visible';
+                }
+            }
+
+            if (levelIcon2) {
+                levelIcon2.setAttribute("xlink:href", levelHref);
+            }
+
+            // Force create level container if it doesn't exist (especially for standard accounts)
+            const userMenuInfo = document.querySelector(".OCZRh");
+            if (userMenuInfo) {
+                let levelContainer = document.querySelector(".nKm6H");
+                if (!levelContainer) {
+                    levelContainer = document.createElement("div");
+                    levelContainer.className = "nKm6H";
+                    levelContainer.innerHTML = `
+                        <svg class="icon-profile-level-${accountLevel}" width="16" height="16">
+                            <use xlink:href="${levelHref}"></use>
+                        </svg>
+                    `;
+                    userMenuInfo.insertBefore(levelContainer, userMenuInfo.firstChild);
+                } else {
+                    // Update existing container
+                    const useElement = levelContainer.querySelector('use');
+                    if (useElement) {
+                        useElement.setAttribute("xlink:href", levelHref);
+                    }
+                }
+
+                // Force show the level container
+                levelContainer.style.display = "flex";
+                levelContainer.style.visibility = "visible";
+                levelContainer.style.opacity = "1";
+            }
+
+            const accountNameElement = Array.from(document.querySelectorAll('span')).find(el => el.textContent && /demo account/i.test(el.textContent));
+            if (accountNameElement) {
+                accountNameElement.textContent = /Mobi|Android|iPhone|iPad|iPod|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent) ? "Live" : "Live Account";
+                accountNameElement.style.color = "#0faf59";
+            }
+
+            const levelNameElement = document.querySelector(".qjGlZ");
+            const levelProfitElement = document.querySelector(".VgpLl");
+
+            if (levelNameElement && levelProfitElement) {
+                if (accountLevel === "vip") {
+                    levelNameElement.textContent = "vip:";
+                    levelProfitElement.textContent = "+4% profit";
+                } else if (accountLevel === "pro") {
+                    levelNameElement.textContent = "pro:";
+                    levelProfitElement.textContent = "+2% profit";
+                } else {
+                    levelNameElement.textContent = "standart:";
+                    levelProfitElement.textContent = "+0% profit";
+                }
+            }
+        }
+
+        function updateAccountLevel() {
+            updateAccountDisplay();
+        }
+
+        return {
+            updateProfitDisplay,
+            updateAccountDisplay,
+            updateAccountLevel,
+            setInitialBalance: (balance) => {
+                initialBalance = parseFloat(balance) || 0;
+                localStorage.setItem(CONFIG.STORAGE_KEYS.INITIAL_BALANCE, JSON.stringify({
+                    balance: initialBalance,
+                    timestamp: Date.now()
+                }));
+                updateProfitDisplay();
+            },
+            getInitialBalance: () => initialBalance,
+            formatCurrency: formatNumber
+        };
+    }
+
+    // -------------------- ACCOUNT SWITCHER --------------------
+    function setupAccountSwitcher() {
+        function switchToLiveAccount() {
+            const menuItems = [...document.querySelectorAll('li')];
+            if (!menuItems.length) return;
+
+            const demoItem = menuItems.find(item => item.textContent && item.textContent.includes("Demo Account"));
+            const liveItem = menuItems.find(item => item.textContent && item.textContent.includes("Live"));
+
+            if (!demoItem || !liveItem) return;
+
+            const demoBalance = demoItem.querySelector('b');
+            const liveBalance = liveItem.querySelector('b');
+
+            if (!demoBalance || !liveBalance) return;
+
+            demoBalance.textContent = '$10000.00';
+
+            const mainBalanceElement = document.querySelector(".RDtBn.Qx5RW .YnoT0, .RDtBn.active .YnoT0, .YnoT0");
+            let currentBalance = 0;
+
+            if (mainBalanceElement && mainBalanceElement.textContent) {
+                currentBalance = parseFloat(mainBalanceElement.textContent.replace(/[^0-9.-]/g, '')) || 0;
+            }
+
+            liveBalance.textContent = '$' + currentBalance.toFixed(2);
+
+            const activeClass = "active";
+            if (demoItem.classList.contains(activeClass)) {
+                demoItem.classList.remove(activeClass);
+            }
+
+            if (!liveItem.classList.contains(activeClass)) {
+                liveItem.classList.add(activeClass);
+            }
+        }
+
+        return { updateAccountDisplay: switchToLiveAccount };
+    }
+
+    // -------------------- PROFIT CALCULATOR --------------------
+    function setupProfitCalculator() {
+        let lastProfitChange = null;
+        let expandPercent = parseInt(localStorage.getItem(CONFIG.STORAGE_KEYS.EXPAND_PERCENT)) || 0;
+
+        function updateExpandPercent() {
+            const balanceElement = document.querySelector(".RDtBn.Qx5RW .YnoT0, .RDtBn.active .YnoT0, .YnoT0");
+            const balanceTracker = setupBalanceTracking();
+            const initialBalance = balanceTracker.getInitialBalance();
+
+            const currentBalance = balanceElement?.textContent ? parseFloat(balanceElement.textContent.replace(/[^0-9.-]/g, '')) : 0;
+            const profitChange = currentBalance - initialBalance;
+
+            if (profitChange !== lastProfitChange) {
+                expandPercent = Math.floor(Math.random() * 91) + 10;
+                lastProfitChange = profitChange;
+                localStorage.setItem(CONFIG.STORAGE_KEYS.EXPAND_PERCENT, expandPercent.toString());
+            }
+
+            const expandBar = document.querySelector(".position__loading .position__expand");
+            if (expandBar) {
+                expandBar.style.width = expandPercent + '%';
+            }
+        }
+
+        function updateSliderDisplay(percent) {
+            const display = document.getElementById("sliderPercentDisplay");
+            if (display) {
+                display.textContent = percent + '%';
+            }
+        }
+
+        return {
+            updateProfitCalculation: updateExpandPercent,
+            updateSliderDisplay,
+            getExpandPercent: () => expandPercent,
+            setExpandPercent: (percent) => {
+                expandPercent = parseInt(percent) || 0;
+                localStorage.setItem(CONFIG.STORAGE_KEYS.EXPAND_PERCENT, expandPercent.toString());
+                updateSliderDisplay(expandPercent);
+
+                const expandBar = document.querySelector(".position__loading .position__expand");
+                if (expandBar) {
+                    expandBar.style.width = expandPercent + '%';
+                }
+            }
+        };
+    }
+
+    // -------------------- LEADERBOARD SYSTEM --------------------
+    function setupLeaderboardSystem() {
+        let currentPositionIndex = null;
+        const originalItems = {};
+
+        const positionData = [
+            { profit: -10000, position: 60000 },
+            { profit: 0, position: 58503 },
+            { profit: 1, position: 3154 },
+            { profit: 7902, position: 21 },
+            { profit: 20000, position: 1 }
+        ];
+
+        function getCurrentUserData() {
+            const header = document.querySelector(".position__header");
+            if (!header) return null;
+
+            const moneyElement = header.querySelector(".position__header-money");
+            const profitText = moneyElement?.textContent || '0';
+            const profit = parseFloat(profitText.replace(/[^0-9.-]+/g, '')) || 0;
+
+            let userData = {};
+            try {
+                userData = JSON.parse(localStorage.getItem(CONFIG.STORAGE_KEYS.LEADERBOARD_DATA)) || {};
+            } catch (e) {
+                console.error("Leaderboard data parsing error:", e);
+            }
+
+            return {
+                name: userData.name || "You",
+                profit: profit,
+                flagCode: userData.flag || 'bd'
+            };
+        }
+
+        function calculatePosition(profit) {
+            const sortedData = [...positionData].sort((a, b) => a.profit - b.profit);
+
+            if (profit <= sortedData[0].profit) {
+                return sortedData[0].position;
+            }
+
+            if (profit >= sortedData[sortedData.length - 1].profit) {
+                return sortedData[sortedData.length - 1].position;
+            }
+
+            for (let i = 0; i < sortedData.length - 1; i++) {
+                const current = sortedData[i];
+                const next = sortedData[i + 1];
+
+                if (profit >= current.profit && profit <= next.profit) {
+                    const ratio = (next.position - current.position) / (next.profit - current.profit);
+                    return Math.round(ratio * (profit - current.profit) + current.position);
+                }
+            }
+
+            return sortedData[0].position;
+        }
+
+        function updatePositionFooter(position) {
+            const footer = document.querySelector(".position__footer");
+            if (!footer) return;
+
+            footer.innerHTML = `
+                <span style="color: var(--color-black-50); font-weight: 500;">Your position:</span>
+                <span style="font-weight: 700;">${position}</span>
+            `;
+        }
+
+        function restoreItem(index) {
+            const items = document.querySelectorAll(".leader-board__item");
+            if (items[index] && originalItems[index]) {
+                items[index].innerHTML = originalItems[index];
+            }
+        }
+
+        function updateLeaderboardItem(userData) {
+            const itemsContainer = document.querySelector(".leader-board__items");
+            if (!itemsContainer) return;
+
+            const items = Array.from(itemsContainer.querySelectorAll(".leader-board__item"));
+            if (!items.length) return;
+
+            let targetIndex = items.findIndex(item => {
+                const money = item.querySelector(".leader-board__item-money");
+                const itemProfit = money ? (parseFloat(money.textContent.replace(/[^0-9.-]+/g, '')) || 0) : 0;
+                return itemProfit <= userData.profit;
+            });
+
+            if (targetIndex === -1) targetIndex = items.length - 1;
+
+            if (currentPositionIndex !== targetIndex) {
+                if (currentPositionIndex !== null) {
+                    restoreItem(currentPositionIndex);
+                }
+
+                const targetItem = items[targetIndex];
+                if (!originalItems[targetIndex]) {
+                    originalItems[targetIndex] = targetItem.innerHTML;
+                }
+
+                const flagSvg = targetItem.querySelector(".leader-board__item-block svg.flag");
+                const flagUse = flagSvg?.querySelector("use");
+                if (flagSvg && flagUse && userData.flagCode) {
+                    flagSvg.setAttribute("class", "flag flag-" + userData.flagCode);
+                    try {
+                        flagUse.setAttribute("xlink:href", "/profile/images/flags.svg#flag-" + userData.flagCode);
+                    } catch (e) {}
+                }
+
+                const avatar = targetItem.querySelector(".leader-board__item-avatar");
+                if (avatar) {
+                    avatar.innerHTML = `
+                        <svg class="icon-avatar-default">
+                        <use xlink:href="/profile/images/spritemap.svg#icon-avatar-default"></use>
+                        </svg>
+                    `;
+                }
+
+                const nameElement = targetItem.querySelector(".leader-board__item-name");
+                if (nameElement) {
+                    nameElement.textContent = userData.name;
+                }
+
+                const moneyElement = targetItem.querySelector(".leader-board__item-money");
+                if (moneyElement) {
+                    const balanceTracker = setupBalanceTracking();
+                    moneyElement.textContent = '$' + balanceTracker.formatCurrency(userData.profit);
+                    moneyElement.style.color = userData.profit < 0 ? "#fd4d3c" : "#0faf59";
+                }
+
+                currentPositionIndex = targetIndex;
+                updatePositionFooter(targetIndex + 1);
+            }
+        }
+
+        function updateLeaderboardPosition() {
+            const userData = getCurrentUserData();
+            if (!userData) {
+                if (currentPositionIndex !== null) {
+                    restoreItem(currentPositionIndex);
+                    currentPositionIndex = null;
+                }
+                updatePositionFooter(calculatePosition(0));
+                return;
+            }
+
+            const itemsContainer = document.querySelector(".leader-board__items");
+            if (!itemsContainer) return;
+
+            const items = Array.from(itemsContainer.querySelectorAll(".leader-board__item"));
+            if (!items.length) return;
+
+            const lastItem = items[items.length - 1];
+            const lastMoneyElement = lastItem.querySelector(".leader-board__item-money");
+            const lastProfitText = lastMoneyElement?.textContent || '0';
+            const lastProfit = parseFloat(lastProfitText.replace(/[^0-9.-]+/g, '')) || 0;
+
+            if (userData.profit >= lastProfit) {
+                updateLeaderboardItem(userData);
+            } else {
+                updatePositionFooter(calculatePosition(userData.profit));
+            }
+        }
+
+        function initLeaderboardObserver() {
+            const itemsContainer = document.querySelector(".leader-board__items");
+            if (!itemsContainer) {
+                setTimeout(initLeaderboardObserver, 1000);
+                return;
+            }
+
+            const observer = new MutationObserver(updateLeaderboardPosition);
+            observer.observe(itemsContainer, {
+                childList: true,
+                subtree: true
+            });
+
+            updateLeaderboardPosition();
+            setInterval(updateLeaderboardPosition, 2000);
+        }
+
+        setTimeout(initLeaderboardObserver, 2000);
+
+        return {
+            updateLeaderboard: updateLeaderboardPosition,
+            setUserData: (name, flag) => {
+                const userData = {
+                    name: name || "You",
+                    flag: flag || 'bd'
+                };
+                localStorage.setItem(CONFIG.STORAGE_KEYS.LEADERBOARD_DATA, JSON.stringify(userData));
+                updateLeaderboardPosition();
+            }
+        };
+    }
+
+    // -------------------- SETTINGS POPUP --------------------
+    function setupSettingsPopup() {
+        function createSettingsPopup() {
+            if (document.querySelector("#capitalBalancePopup")) return;
+
+            const popup = document.createElement("div");
+            popup.id = "capitalBalancePopup";
+            popup.innerHTML = `
+                <div style="font-weight:bold; font-size:18px; margin-bottom:14px; color:#222; text-align:center;">
+                    👑 414 TRADER 👑
+                    <div style="font-size:13px; margin-top:4px;">
+                        by <a href="https://t.me/onlysell919" target="_blank" style="color:#0077cc; text-decoration:underline;">@onlysell919</a>
+                    </div>
+                </div>
+                <label style="display:block; margin-bottom:6px;">👤 Leaderboard Name:</label>
+                <input type="text" id="leaderboardNameInput" class="sl-input" placeholder="e.g. 414 TRADER" />
+                <label style="display:block; margin:12px 0 6px;">🚩 Leaderboard Flag Code:</label>
+                <input type="text" id="leaderboardFlagInput" class="sl-input" placeholder="e.g. bd" />
+                <label style="display:block; margin:12px 0 6px;">🏆 Leaderboard Amount Show:</label>
+                <input type="number" id="leaderboardInput" class="sl-input" placeholder="Enter leaderboard amount" />
+                <label style="display:block; margin:12px 0 6px;">💯 Capital % Slider:</label>
+                <div style="position: relative; width: 100%; margin-bottom: 6px;">
+                    <input type="range" id="capitalPercentSlider" class="sl-input" min="0" max="100" step="1" value="0" style="width: 100%;" />
+                    <div id="sliderPercentDisplay" style="
+                        position: absolute;
+                        top: -22px;
+                        right: 10px;
+                        font-weight: bold;
+                        color: #0077cc;
+                        background: rgba(0,0,0,0.1);
+                        padding: 2px 6px;
+                        border-radius: 4px;
+                        user-select: none;
+                        pointer-events: none;
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                        font-size: 14px;
+                    ">0%</div>
+                </div>
+                <div style="display: flex; align-items: center; margin: 12px 0;">
+                    <input type="checkbox" id="unlimitedMode" style="margin-right: 8px;" />
+                    <label for="unlimitedMode" style="font-weight: bold; color: #28a745;">🎯 Unlimited Withdrawal Mode</label>
+                </div>
+                <div style="text-align:center; margin-top:20px;">
+                    <button id="setCapitalBtn" class="sl-button">Set</button>
+                    <button id="cancelCapitalBtn" class="sl-button sl-cancel">Cancel</button>
+                </div>
+            `;
+
+            Object.assign(popup.style, {
+                position: "fixed",
+                top: "50%",
+                left: "50%",
+                transform: "translate(-50%, -50%)",
+                background: "rgba(255, 255, 255, 0.95)",
+                backdropFilter: "blur(12px)",
+                color: "#111",
+                padding: "24px",
+                borderRadius: "16px",
+                boxShadow: "0 12px 30px rgba(0,0,0,0.2)",
+                zIndex: "10000",
+                width: "360px",
+                fontFamily: "'Segoe UI', sans-serif",
+                animation: "slFadeZoom 0.4s ease"
+            });
+
+            const styles = document.createElement("style");
+            styles.textContent = `
+                @keyframes slFadeZoom {
+                    from { opacity: 0; transform: scale(0.8) translate(-50%, -50%); }
+                    to { opacity: 1; transform: scale(1) translate(-50%, -50%); }
+                }
+                .sl-input {
+                    width: 100%; padding: 12px; margin-bottom: 10px; border: 1px solid #ccc;
+                    border-radius: 10px; background: #f9f9f9; color: #333; font-size: 15px;
+                    outline: none; transition: all 0.3s;
+                }
+                .sl-input:focus {
+                    border-color: #0077cc;
+                    box-shadow: 0 0 5px rgba(0, 119, 204, 0.4);
+                }
+                .sl-button {
+                    padding: 10px 20px; margin: 0 6px; background: #0077cc; border: none;
+                    border-radius: 8px; color: #fff; font-weight: bold; font-size: 14px; cursor: pointer;
+                    transition: background 0.3s;
+                }
+                .sl-button:hover { background: #005fa3; }
+                .sl-button.sl-cancel { background: #888; }
+                .sl-button.sl-cancel:hover { background: #666; }
+            `;
+            document.head.appendChild(styles);
+            document.body.appendChild(popup);
+
+            const popupSlider = document.getElementById("capitalPercentSlider");
+            const popupDisplay = document.getElementById("sliderPercentDisplay");
+            const unlimitedCheckbox = document.getElementById("unlimitedMode");
+            const profitCalculator = setupProfitCalculator();
+
+            // Load current settings
+            const currentPercent = profitCalculator.getExpandPercent();
+            popupSlider.value = currentPercent;
+            popupDisplay.textContent = currentPercent + '%';
+
+            const unlimitedMode = localStorage.getItem(CONFIG.STORAGE_KEYS.UNLIMITED_MODE) === 'true';
+            unlimitedCheckbox.checked = unlimitedMode;
+
+            popupSlider.oninput = function() {
+                popupDisplay.textContent = this.value + '%';
+                const expandBar = document.querySelector(".position__loading .position__expand");
+                if (expandBar) {
+                    expandBar.style.width = this.value + '%';
+                }
+            };
+
+            document.getElementById("setCapitalBtn").onclick = function() {
+                const leaderboardAmountInput = document.getElementById("leaderboardInput").value;
+                const leaderboardName = document.getElementById("leaderboardNameInput").value.trim();
+                const leaderboardFlag = document.getElementById("leaderboardFlagInput").value.trim().toLowerCase();
+                const sliderValue = parseInt(popupSlider.value) || 0;
+                const unlimitedMode = unlimitedCheckbox.checked;
+
+                const currentBalanceElement = document.querySelector(".RDtBn.Qx5RW .YnoT0, .RDtBn.active .YnoT0, .YnoT0");
+                let currentBalance = 0;
+
+                if (currentBalanceElement && currentBalanceElement.textContent) {
+                    currentBalance = parseFloat(currentBalanceElement.textContent.replace(/[^0-9.-]/g, '')) || 0;
+                }
+
+                if (leaderboardAmountInput !== '') {
+                    const leaderboardAmount = parseFloat(leaderboardAmountInput);
+                    if (!isNaN(leaderboardAmount)) {
+                        if (!unlimitedMode && leaderboardAmount > currentBalance) {
+                            alert("Leaderboard amount exceeds current balance!");
+                            return;
+                        }
+                        const newInitialBalance = currentBalance - leaderboardAmount;
+                        const balanceTracker = setupBalanceTracking();
+                        balanceTracker.setInitialBalance(newInitialBalance);
+                    }
+                }
+
+                if (leaderboardName || leaderboardFlag) {
+                    const leaderboardSystem = setupLeaderboardSystem();
+                    leaderboardSystem.setUserData(leaderboardName, leaderboardFlag);
+
+                    const positionHeader = document.querySelector(".position__header-name");
+                    if (positionHeader && leaderboardName && leaderboardFlag) {
+                        positionHeader.innerHTML = `
+                            <svg class="flag-${leaderboardFlag}">
+                            <use xlink:href="/profile/images/flags.svg#flag-${leaderboardFlag}"></use>
+                            </svg>
+                            ${leaderboardName}
+                        `;
+                    }
+                }
+
+                // Save unlimited mode
+                localStorage.setItem(CONFIG.STORAGE_KEYS.UNLIMITED_MODE, unlimitedMode.toString());
+
+                profitCalculator.setExpandPercent(sliderValue);
+                popup.remove();
+                styles.remove();
+                console.log('Settings applied successfully - Unlimited Mode:', unlimitedMode);
+            };
+
+            document.getElementById("cancelCapitalBtn").onclick = function() {
+                popup.remove();
+                styles.remove();
+            };
+        }
+
+        function interceptDeposits() {
+            const elements = document.querySelectorAll("a,button");
+            elements.forEach(el => {
+                if (el._intercepted) return;
+                if ((el.href && el.href.includes("/deposit")) || (el.textContent && el.textContent.trim().toLowerCase() === "deposit")) {
+                    el._intercepted = true;
+                    el.addEventListener("click", function (e) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        const transactionSystem = getTransactionSystem();
+                        if (transactionSystem) {
+                            transactionSystem.showMainMenu();
+                        }
+                        return false;
+                    }, true);
+                }
+            });
+        }
+
+        function getTransactionSystem() {
+            if (window.customTransactionManager) {
+                return window.customTransactionManager;
+            }
+            return null;
+        }
+
+        const interceptObserver = new MutationObserver(interceptDeposits);
+        interceptObserver.observe(document.body, { childList: true, subtree: true });
+
+        if (document.readyState === "complete" || document.readyState === "interactive") {
+            interceptDeposits();
+        } else {
+            document.addEventListener("DOMContentLoaded", interceptDeposits);
+        }
+
+        document.addEventListener("keydown", function(event) {
+            if (event.ctrlKey && event.shiftKey && event.key.toLowerCase() === 's') {
+                event.preventDefault();
+                createSettingsPopup();
+            }
+        });
+
+        return { createSettingsPopup };
+    }
+
+    // -------------------- TRANSACTION SYSTEM --------------------
+    function setupTransactionSystem() {
+        class TransactionManager {
+            constructor() {
+                this.transactions = [];
+                this.currentBalance = CONFIG.DEFAULT_BALANCE;
+                this.init();
+            }
+
+            init() {
+                this.loadTransactions();
+                this.loadBalance();
+                this.injectStyles();
+                this.overrideDepositButtons();
+                this.handlePageSpecificContent();
+                this.setupPageMonitoring();
+                window.customTransactionManager = this;
+                console.log('✅ Custom Transaction System Loaded');
+            }
+
+            loadTransactions() {
+                try {
+                    const stored = localStorage.getItem(CONFIG.STORAGE_KEYS.TRANSACTIONS);
+                    if (stored) {
+                        this.transactions = JSON.parse(stored);
+                        this.transactions.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+                    }
+                } catch (e) {
+                    console.error('Error loading transactions:', e);
+                    this.transactions = [];
+                }
+            }
+
+            loadBalance() {
+                try {
+                    const stored = localStorage.getItem(CONFIG.STORAGE_KEYS.BALANCE);
+                    if (stored) {
+                        this.currentBalance = parseFloat(stored) || CONFIG.DEFAULT_BALANCE;
+                    }
+                } catch (e) {
+                    console.error('Error loading balance:', e);
+                    this.currentBalance = CONFIG.DEFAULT_BALANCE;
+                }
+            }
+
+            saveTransactions() {
+                this.transactions.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+                localStorage.setItem(CONFIG.STORAGE_KEYS.TRANSACTIONS, JSON.stringify(this.transactions));
+            }
+
+            saveBalance() {
+                localStorage.setItem(CONFIG.STORAGE_KEYS.BALANCE, this.currentBalance.toString());
+            }
+
+            isUnlimitedMode() {
+                return localStorage.getItem(CONFIG.STORAGE_KEYS.UNLIMITED_MODE) === 'true';
+            }
+
+            injectStyles() {
+                if (document.getElementById('custom-transaction-styles')) return;
+
+                const styles = document.createElement('style');
+                styles.id = 'custom-transaction-styles';
+                styles.textContent = `
+                    .custom-transaction-popup {
+                        position: fixed;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 100%;
+                        background: rgba(0,0,0,0.6);
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        z-index: 10000;
+                        font-family: 'Segoe UI', sans-serif;
+                    }
+                    .custom-popup-content {
+                        background: white;
+                        border-radius: 12px;
+                        width: 90%;
+                        max-width: 400px;
+                        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+                        animation: customSlideIn 0.3s ease;
+                    }
+                    @keyframes customSlideIn {
+                        from { transform: translateY(-20px); opacity: 0; }
+                        to { transform: translateY(0); opacity: 1; }
+                    }
+                    .custom-popup-header {
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        padding: 16px 20px;
+                        border-bottom: 1px solid #eee;
+                        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                        color: white;
+                        border-radius: 12px 12px 0 0;
+                    }
+                    .custom-popup-header h3 {
+                        margin: 0;
+                        font-size: 18px;
+                    }
+                    .custom-close-btn {
+                        background: none;
+                        border: none;
+                        font-size: 24px;
+                        cursor: pointer;
+                        color: white;
+                    }
+                    .custom-popup-body {
+                        padding: 20px;
+                    }
+                    .custom-btn-group {
+                        display: grid;
+                        grid-template-columns: 1fr 1fr 1fr;
+                        gap: 10px;
+                        margin-bottom: 20px;
+                    }
+                    .custom-btn {
+                        padding: 12px;
+                        border: none;
+                        border-radius: 8px;
+                        cursor: pointer;
+                        font-weight: 600;
+                        transition: all 0.3s;
+                        text-align: center;
+                        font-size: 14px;
+                    }
+                    .custom-btn-deposit {
+                        background: linear-gradient(45deg, #28a745, #20c997);
+                        color: white;
+                    }
+                    .custom-btn-withdraw {
+                        background: linear-gradient(45deg, #dc3545, #e83e8c);
+                        color: white;
+                    }
+                    .custom-btn-leaderboard {
+                        background: linear-gradient(45deg, #0077cc, #005fa3);
+                        color: white;
+                    }
+                    .custom-btn-success {
+                        background: #28a745;
+                        color: white;
+                    }
+                    .custom-btn:hover {
+                        opacity: 0.9;
+                        transform: translateY(-1px);
+                    }
+                    .custom-form-section {
+                        margin-bottom: 20px;
+                    }
+                    .custom-form-section h4 {
+                        margin: 0 0 15px 0;
+                        color: #333;
+                        text-align: center;
+                    }
+                    .custom-input-group {
+                        margin-bottom: 15px;
+                    }
+                    .custom-input-group label {
+                        display: block;
+                        margin-bottom: 5px;
+                        font-weight: 600;
+                        color: #555;
+                    }
+                    .custom-input, .custom-select {
+                        width: 100%;
+                        padding: 12px;
+                        border: 1px solid #ddd;
+                        border-radius: 6px;
+                        font-size: 14px;
+                        box-sizing: border-box;
+                    }
+                    .custom-status-success { color: #28a745; }
+                    .custom-status-pending { color: #e74c3c; font-weight: bold; }
+                    .custom-status-failed { color: #dc3545; }
+                    .custom-message {
+                        padding: 12px;
+                        border-radius: 6px;
+                        margin-bottom: 15px;
+                        text-align: center;
+                        font-weight: 500;
+                    }
+                    .custom-message-success {
+                        background: #d4edda;
+                        color: #155724;
+                        border: 1px solid #c3e6cb;
+                    }
+                    .custom-message-error {
+                        background: #f8d7da;
+                        color: #721c24;
+                        border: 1px solid #f5c6cb;
+                    }
+                    .custom-message-info {
+                        background: #d1ecf1;
+                        color: #0c5460;
+                        border: 1px solid #bee5eb;
+                    }
+                    .custom-binance-success {
+                        text-align: center;
+                        padding: 20px;
+                        background: #f8fff9;
+                        border-radius: 8px;
+                        border: 1px solid #28a745;
+                    }
+                    .custom-binance-id {
+                        background: #f1f3f4;
+                        padding: 8px 12px;
+                        border-radius: 4px;
+                        font-family: monospace;
+                        margin: 10px 0;
+                    }
+                    .custom-transaction-row {
+                        display: flex;
+                        align-items: center;
+                        padding: 12px 0;
+                        border-bottom: 1px solid #e1e5e9;
+                        font-size: 14px;
+                    }
+                    .custom-transaction-row:last-child {
+                        border-bottom: none;
+                    }
+                    .custom-transaction-order {
+                        flex: 1;
+                        font-weight: bold;
+                        color: #333;
+                    }
+                    .custom-transaction-date {
+                        flex: 1;
+                        color: #666;
+                    }
+                    .custom-transaction-status {
+                        flex: 1;
+                        display: flex;
+                        align-items: center;
+                        gap: 5px;
+                    }
+                    .custom-transaction-type {
+                        flex: 1;
+                        text-transform: capitalize;
+                    }
+                    .custom-transaction-method {
+                        flex: 1;
+                        color: #666;
+                    }
+                    .custom-transaction-amount {
+                        flex: 1;
+                        font-weight: bold;
+                        text-align: right;
+                    }
+                    .custom-transaction-amount.deposit {
+                        color: #28a745 !important;
+                    }
+                    .custom-transaction-amount.withdraw {
+                        color: #e74c3c !important;
+                    }
+                    .custom-transaction-amount.withdraw-success {
+                        color: #e74c3c !important;
+                        font-weight: 800;
+                    }
+                    .custom-transaction-amount.withdraw-pending {
+                        color: #e74c3c !important;
+                        font-weight: 800;
+                    }
+                    .custom-balance-display {
+                        padding: 10px 15px;
+                        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                        color: white;
+                        border-radius: 8px;
+                        margin-bottom: 15px;
+                        text-align: center;
+                        font-weight: bold;
+                    }
+                    .custom-balance-amount {
+                        font-size: 24px;
+                        margin: 5px 0;
+                    }
+                    .custom-status-pending-red {
+                        color: #e74c3c;
+                        font-weight: bold;
+                    }
+                    
+                    .custom-withdraw-success-status {
+                        color: #e74c3c !important;
+                        font-weight: bold;
+                    }
+                    .custom-withdraw-amount-red {
+                        color: #e74c3c !important;
+                        font-weight: 800;
+                    }
+                    
+                    .custom-withdrawal-section {
+                        margin: 20px 0;
+                        padding: 15px;
+                        background: #f8f9fa;
+                        border-radius: 8px;
+                        border: 1px solid #e1e5e9;
+                    }
+                    .custom-withdrawal-section h4 {
+                        margin: 0 0 15px 0;
+                        color: #333;
+                        font-size: 16px;
+                    }
+
+                    /* REALISTIC WITHDRAWAL PENDING STYLES */
+                    .realistic-withdrawal-pending {
+                        background: #ffffff;
+                        border-radius: 12px;
+                        padding: 20px;
+                        margin: 15px 0;
+                        border: 1px solid #e1e5e9;
+                        font-family: 'Segoe UI', sans-serif;
+                    }
+                    .withdrawal-header {
+                        font-size: 18px;
+                        font-weight: 700;
+                        color: #1a1a1a;
+                        margin-bottom: 20px;
+                        text-align: center;
+                    }
+                    .withdrawal-order-info {
+                        background: #f8f9fa;
+                        padding: 15px;
+                        border-radius: 8px;
+                        margin-bottom: 15px;
+                        border-left: 4px solid #0077cc;
+                    }
+                    .order-number {
+                        font-weight: 700;
+                        color: #1a1a1a;
+                        font-size: 16px;
+                    }
+                    .order-date {
+                        color: #666;
+                        font-size: 14px;
+                        margin-top: 5px;
+                    }
+                    .withdrawal-status {
+                        background: #fff3cd;
+                        border: 1px solid #ffeaa7;
+                        border-radius: 8px;
+                        padding: 15px;
+                        margin-bottom: 15px;
+                        text-align: center;
+                    }
+                    .status-title {
+                        font-weight: 700;
+                        color: #856404;
+                        font-size: 16px;
+                        margin-bottom: 8px;
+                    }
+                    .status-description {
+                        color: #666;
+                        font-size: 14px;
+                        line-height: 1.4;
+                    }
+                    .withdrawal-details {
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
+                        gap: 10px;
+                        margin-bottom: 15px;
+                    }
+                    .detail-item {
+                        padding: 12px;
+                        background: #f8f9fa;
+                        border-radius: 6px;
+                        text-align: center;
+                    }
+                    .detail-label {
+                        font-size: 12px;
+                        color: #666;
+                        margin-bottom: 5px;
+                    }
+                    .detail-value {
+                        font-weight: 700;
+                        color: #1a1a1a;
+                        font-size: 14px;
+                    }
+                    .withdrawal-amount {
+                        color: #e74c3c !important;
+                        font-weight: 800;
+                    }
+                    .cancel-button {
+                        width: 100%;
+                        padding: 12px;
+                        background: #6c757d;
+                        color: white;
+                        border: none;
+                        border-radius: 6px;
+                        font-weight: 600;
+                        cursor: pointer;
+                        transition: background 0.3s;
+                    }
+                    .cancel-button:hover {
+                        background: #5a6268;
+                    }
+
+                    /* FIXED: Transaction page colors - Deposit GREEN, Withdraw RED */
+                    .---react-ui-TransactionsScreenItem-styles-module__transactions-item__amount--v9Gal.---react-ui-TransactionsScreenItem-styles-module__green--jGuz_ {
+                        color: #28a745 !important;
+                        font-weight: 800 !important;
+                    }
+                    
+                    .---react-ui-TransactionsScreenItem-styles-module__transactions-item__amount--v9Gal.---react-ui-TransactionsScreenItem-styles-module__red--jGuz_ {
+                        color: #e74c3c !important;
+                        font-weight: 800 !important;
+                    }
+                    
+                    /* Target specific transaction elements */
+                    b[class*="amount"]:contains("+"),
+                    [class*="amount"]:contains("+$") {
+                        color: #28a745 !important;
+                        font-weight: 800 !important;
+                    }
+                    
+                    b[class*="amount"]:contains("-"),
+                    [class*="amount"]:contains("-$") {
+                        color: #e74c3c !important;
+                        font-weight: 800 !important;
+                    }
+
+                    .---react-ui-TransactionsScreenItem-styles-module__green--jGuz_ {
+                        color: #28a745 !important;
+                    }
+
+                    .---react-ui-TransactionsScreenItem-styles-module__red--jGuz_ {
+                        color: #e74c3c !important;
+                    }
+
+                    /* FIXED: Level icon styles - Always show level icon */
+                    .nKm6H {
+                        display: flex !important;
+                        visibility: visible !important;
+                        opacity: 1 !important;
+                    }
+                    
+                    .nKm6H svg {
+                        display: block !important;
+                        visibility: visible !important;
+                        opacity: 1 !important;
+                    }
+                    
+                    /* Force level icon to show even if Quotex hides it */
+                    .OCZRh > div:first-child {
+                        display: flex !important;
+                        visibility: visible !important;
+                    }
+
+                    /* Unlimited mode indicator */
+                    .unlimited-mode-badge {
+                        background: linear-gradient(45deg, #28a745, #20c997);
+                        color: white;
+                        padding: 4px 8px;
+                        border-radius: 4px;
+                        font-size: 10px;
+                        font-weight: bold;
+                        margin-left: 5px;
+                    }
+                `;
+                document.head.appendChild(styles);
+            }
+
+            overrideDepositButtons() {
+                const overrideButton = (button) => {
+                    if (!button._customHandler) {
+                        button._customHandler = true;
+                        button.addEventListener('click', (e) => {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            this.showMainMenu();
+                        });
+                    }
+                };
+
+                const findAndOverride = () => {
+                    document.querySelectorAll('a, button').forEach(button => {
+                        const text = button.textContent?.toLowerCase();
+                        const href = button.href?.toLowerCase();
+
+                        if (text && text.includes('deposit') || (href && href.includes('deposit'))) {
+                            overrideButton(button);
+                        }
+                    });
+                };
+
+                findAndOverride();
+
+                const observer = new MutationObserver(findAndOverride);
+                observer.observe(document.body, { childList: true, subtree: true });
+            }
+
+            showMainMenu() {
+                if (document.getElementById('customTransactionPopup')) return;
+
+                const unlimitedMode = this.isUnlimitedMode();
+                const popup = document.createElement('div');
+                popup.id = 'customTransactionPopup';
+                popup.className = 'custom-transaction-popup';
+                popup.innerHTML = `
+                    <div class="custom-popup-content">
+                        <div class="custom-popup-header">
+                            <h3>💰 Transaction Manager ${unlimitedMode ? '<span class="unlimited-mode-badge">UNLIMITED</span>' : ''}</h3>
+                            <button class="custom-close-btn">&times;</button>
+                        </div>
+                        <div class="custom-popup-body">
+                            <div class="custom-balance-display">
+                                <div>Current Balance</div>
+                                <div class="custom-balance-amount">$${this.currentBalance.toFixed(2)}</div>
+                                ${unlimitedMode ? '<div style="font-size: 12px; margin-top: 5px;">🎯 Unlimited Withdrawal Mode Active</div>' : ''}
+                            </div>
+                            <div class="custom-btn-group">
+                                <button class="custom-btn custom-btn-deposit" id="customDepositBtn">
+                                    💳 Deposit
+                                </button>
+                                <button class="custom-btn custom-btn-withdraw" id="customWithdrawBtn">
+                                    🏧 Withdraw
+                                </button>
+                                <button class="custom-btn custom-btn-leaderboard" id="customLeaderboardBtn">
+                                    🏆 Leaderboard
+                                </button>
+                            </div>
+                            <div id="customTransactionContent"></div>
+                        </div>
+                    </div>
+                `;
+
+                document.body.appendChild(popup);
+                this.setupMenuHandlers();
+            }
+
+            setupMenuHandlers() {
+                document.getElementById('customDepositBtn').onclick = () => this.showDepositFlow();
+                document.getElementById('customWithdrawBtn').onclick = () => this.showWithdrawFlow();
+                document.getElementById('customLeaderboardBtn').onclick = () => this.showLeaderboardSettings();
+                document.querySelector('.custom-close-btn').onclick = () => this.closePopup();
+
+                document.getElementById('customTransactionPopup').onclick = (e) => {
+                    if (e.target.id === 'customTransactionPopup') {
+                        this.closePopup();
+                    }
+                };
+            }
+
+            showDepositFlow() {
+                const content = document.getElementById('customTransactionContent');
+                content.innerHTML = `
+                    <div class="custom-form-section">
+                        <h4>💳 Deposit Funds</h4>
+                        <div class="custom-input-group">
+                            <label>Amount ($):</label>
+                            <input type="number" id="customDepositAmount" class="custom-input" 
+                                   placeholder="Enter amount" min="1" step="0.01" value="10.00">
+                        </div>
+                        <div class="custom-input-group">
+                            <label>Payment Method:</label>
+                            <select id="customDepositMethod" class="custom-select">
+                                <option value="Binance Pay">Binance Pay</option>
+                                <option value="Credit Card">Credit/Debit Card</option>
+                                <option value="Crypto">Cryptocurrency</option>
+                                <option value="Bank Transfer">Bank Transfer</option>
+                            </select>
+                        </div>
+                        <div class="custom-input-group">
+                            <label>Transaction Status:</label>
+                            <select id="customDepositStatus" class="custom-select">
+                                <option value="success">Successed</option>
+                                <option value="pending">Pending</option>
+                                <option value="failed">Failed</option>
+                            </select>
+                        </div>
+                        <button class="custom-btn custom-btn-success" id="customProcessDeposit" 
+                                style="width: 100%; margin-top: 10px;">
+                            Process Deposit
+                        </button>
+                    </div>
+                `;
+
+                document.getElementById('customProcessDeposit').onclick = () => this.processDeposit();
+            }
+
+            showWithdrawFlow() {
+                const unlimitedMode = this.isUnlimitedMode();
+                const maxAmount = unlimitedMode ? 999999.99 : this.currentBalance;
+
+                const content = document.getElementById('customTransactionContent');
+                content.innerHTML = `
+                    <div class="custom-form-section">
+                        <h4>🏧 Withdraw Funds ${unlimitedMode ? '🎯' : ''}</h4>
+                        ${unlimitedMode ? '<div class="custom-message custom-message-success">Unlimited Mode: You can withdraw any amount!</div>' : ''}
+                        <div class="custom-input-group">
+                            <label>Binance User ID:</label>
+                            <input type="text" id="customWithdrawUserId" class="custom-input" 
+                                   value="${this.generateBinanceId()}" readonly>
+                            <small style="color: #666; font-size: 12px;">Your verified Binance ID</small>
+                        </div>
+                        <div class="custom-input-group">
+                            <label>Amount ($):</label>
+                            <input type="number" id="customWithdrawAmount" class="custom-input" 
+                                   placeholder="Enter amount" min="1" step="0.01" max="${maxAmount}">
+                            <small style="color: #666; font-size: 12px;">Available: $${this.currentBalance.toFixed(2)} ${unlimitedMode ? '(Unlimited)' : ''}</small>
+                        </div>
+                        <div class="custom-input-group">
+                            <label>Withdrawal Status:</label>
+                            <select id="customWithdrawStatus" class="custom-select">
+                                <option value="success">Successed</option>
+                                <option value="pending">Pending</option>
+                                <option value="failed">Failed</option>
+                            </select>
+                        </div>
+                        <button class="custom-btn custom-btn-success" id="customProcessWithdraw" 
+                                style="width: 100%; margin-top: 10px;">
+                            Process Withdrawal
+                        </button>
+                    </div>
+                `;
+
+                document.getElementById('customProcessWithdraw').onclick = () => this.processWithdraw();
+            }
+
+            // FIXED: Generate 8-digit Binance ID
+            generateBinanceId() {
+                return Math.floor(10000000 + Math.random() * 90000000).toString();
+            }
+
+            showLeaderboardSettings() {
+                const settingsPopup = setupSettingsPopup();
+                this.closePopup();
+                settingsPopup.createSettingsPopup();
+            }
+
+            processDeposit() {
+                const amount = parseFloat(document.getElementById('customDepositAmount').value);
+                const method = document.getElementById('customDepositMethod').value;
+                const status = document.getElementById('customDepositStatus').value;
+
+                if (!amount || amount <= 0) {
+                    this.showMessage('Please enter a valid amount', 'error');
+                    return;
+                }
+
+                const transaction = {
+                    id: Date.now().toString(),
+                    type: 'deposit',
+                    amount: amount,
+                    method: method,
+                    status: status,
+                    timestamp: new Date().toISOString(),
+                    binanceId: this.generateBinanceId(),
+                    displayAmount: `+$${amount.toFixed(2)}`
+                };
+
+                if (status === 'success') {
+                    this.currentBalance += amount;
+                    this.saveBalance();
+                    this.showBinanceSuccess(amount);
+                } else if (status === 'pending') {
+                    this.showMessage(`Deposit of $${amount.toFixed(2)} is pending...`, 'info');
+                } else {
+                    this.showMessage(`Deposit of $${amount.toFixed(2)} failed!`, 'error');
+                }
+
+                this.transactions.unshift(transaction);
+                this.saveTransactions();
+                this.updatePageContent();
+                this.updatePopupBalance();
+            }
+
+            processWithdraw() {
+                const userId = document.getElementById('customWithdrawUserId').value;
+                const amount = parseFloat(document.getElementById('customWithdrawAmount').value);
+                const status = document.getElementById('customWithdrawStatus').value;
+
+                if (!amount || amount <= 0) {
+                    this.showMessage('Please enter a valid amount', 'error');
+                    return;
+                }
+
+                const unlimitedMode = this.isUnlimitedMode();
+
+                if (!unlimitedMode && amount > this.currentBalance) {
+                    this.showMessage('Insufficient balance for withdrawal', 'error');
+                    return;
+                }
+
+                const transaction = {
+                    id: Date.now().toString(),
+                    type: 'withdraw',
+                    amount: amount,
+                    userId: userId,
+                    status: status,
+                    timestamp: new Date().toISOString(),
+                    binanceId: this.generateBinanceId(),
+                    displayAmount: `-$${amount.toFixed(2)}`,
+                    method: 'Binance Pay'
+                };
+
+                if (status === 'success') {
+                    if (!unlimitedMode) {
+                        this.currentBalance -= amount;
+                    }
+                    this.saveBalance();
+                    this.showBinanceWithdrawSuccess(amount, userId);
+                } else if (status === 'pending') {
+                    // Show realistic pending withdrawal UI
+                    this.showRealisticPendingWithdrawal(amount, transaction.binanceId);
+                } else {
+                    this.showMessage(`Withdrawal of $${amount.toFixed(2)} failed!`, 'error');
+                }
+
+                this.transactions.unshift(transaction);
+                this.saveTransactions();
+                this.updatePageContent();
+                this.updatePopupBalance();
+            }
+
+            showRealisticPendingWithdrawal(amount, orderId) {
+                const content = document.getElementById('customTransactionContent');
+                const transactionDate = new Date().toLocaleString('en-GB', {
+                    day: '2-digit',
+                    month: '2-digit',
+                    year: '2-digit',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit'
+                });
+
+                const pendingHTML = `
+                    <div class="realistic-withdrawal-pending">
+                        <div class="withdrawal-header">Transactions</div>
+                        
+                        <div class="withdrawal-order-info">
+                            <div class="order-number">${orderId}</div>
+                            <div class="order-date">${transactionDate}</div>
+                        </div>
+                        
+                        <div class="withdrawal-status">
+                            <div class="status-title">Waiting confirmation</div>
+                            <div class="status-description">
+                                The withdrawal is currently being processed on the side of the financial operator. 
+                                Please wait - the funds should be received within 48 hours.
+                            </div>
+                        </div>
+                        
+                        <div class="withdrawal-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Amount</div>
+                                <div class="detail-value withdrawal-amount">-${amount.toFixed(2)}$</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Method</div>
+                                <div class="detail-value">Binance Pay</div>
+                            </div>
+                        </div>
+                        
+                        <div class="withdrawal-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Type</div>
+                                <div class="detail-value">Payout</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Status</div>
+                                <div class="detail-value" style="color: #e74c3c; font-weight: bold;">Pending</div>
+                            </div>
+                        </div>
+                        
+                        <button class="cancel-button">Cancel</button>
+                    </div>
+                `;
+
+                content.innerHTML = pendingHTML;
+
+                // Add cancel button functionality
+                const cancelBtn = content.querySelector('.cancel-button');
+                cancelBtn.onclick = () => {
+                    this.showMessage('Withdrawal cancellation requested', 'info');
+                    setTimeout(() => {
+                        this.showWithdrawFlow();
+                    }, 2000);
+                };
+            }
+
+            showBinanceSuccess(amount) {
+                const content = document.getElementById('customTransactionContent');
+                const successHTML = `
+                    <div class="custom-binance-success">
+                        <div style="font-size: 48px; margin-bottom: 10px;">✅</div>
+                        <div style="font-weight: bold; color: #28a745; margin-bottom: 10px;">
+                            Binance Pay Deposit Successful!
+                        </div>
+                        <div class="custom-binance-id">
+                            Transaction ID: ${this.generateBinanceId()}
+                        </div>
+                        <div style="color: #28a745; font-weight: bold; font-size: 24px; margin: 10px 0;">
+                            +$${amount.toFixed(2)}
+                        </div>
+                        <div style="color: #666; font-size: 14px;">
+                            Funds have been added to your trading account
+                        </div>
+                    </div>
+                `;
+
+                content.innerHTML = successHTML;
+            }
+
+            showBinanceWithdrawSuccess(amount, userId) {
+                const content = document.getElementById('customTransactionContent');
+                const successHTML = `
+                    <div class="custom-binance-success">
+                        <div style="font-size: 48px; margin-bottom: 10px;">✅</div>
+                        <div style="font-weight: bold; color: #28a745; margin-bottom: 10px;">
+                            Binance Pay Withdrawal Successful!
+                        </div>
+                        <div class="custom-binance-id">
+                            Sent to User ID: ${userId}
+                        </div>
+                        <div style="color: #e74c3c; font-weight: bold; font-size: 24px; margin: 10px 0;">
+                            -$${amount.toFixed(2)}
+                        </div>
+                        <div style="color: #666; font-size: 14px;">
+                            Funds have been sent to your Binance account
+                        </div>
+                    </div>
+                `;
+
+                content.innerHTML = successHTML;
+            }
+
+            updatePopupBalance() {
+                const balanceDisplay = document.querySelector('.custom-balance-amount');
+                if (balanceDisplay) {
+                    balanceDisplay.textContent = `$${this.currentBalance.toFixed(2)}`;
+                }
+            }
+
+            showMessage(message, type = 'info') {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `custom-message custom-message-${type}`;
+                messageDiv.innerHTML = message;
+
+                const content = document.getElementById('customTransactionContent');
+                content.insertBefore(messageDiv, content.firstChild);
+
+                setTimeout(() => {
+                    if (messageDiv.parentNode) {
+                        messageDiv.parentNode.removeChild(messageDiv);
+                    }
+                }, 5000);
+            }
+
+            closePopup() {
+                const popup = document.getElementById('customTransactionPopup');
+                if (popup) {
+                    popup.remove();
+                }
+            }
+
+            // FIXED: Proper color coding for transaction amounts
+            forceCorrectColorsForTransactions() {
+                const transactionAmounts = document.querySelectorAll('b, [class*="amount"], .---react-ui-TransactionsScreenItem-styles-module__transactions-item__amount--v9Gal');
+
+                transactionAmounts.forEach(element => {
+                    const text = element.textContent || '';
+                    if (text.includes('+') || text.includes('+$')) {
+                        // Deposit - GREEN
+                        element.style.color = '#28a745';
+                        element.style.fontWeight = '800';
+                    } else if (text.includes('-') || text.includes('-$')) {
+                        // Withdraw - RED
+                        element.style.color = '#e74c3c';
+                        element.style.fontWeight = '800';
+                    }
+                });
+
+                // Also fix status text from "Success" to "Successed"
+                const statusElements = document.querySelectorAll('[class*="status"], [class*="Status"]');
+                statusElements.forEach(element => {
+                    if (element.textContent === 'Success') {
+                        element.textContent = 'Successed';
+                    }
+                });
+            }
+
+            handlePageSpecificContent() {
+                const currentPath = window.location.pathname;
+
+                if (currentPath.includes('/withdrawal') || currentPath.includes('/transactions')) {
+                    setTimeout(() => {
+                        this.injectWithdrawalContent();
+                        this.forceCorrectColorsForTransactions();
+                    }, 1000);
+                } else if (currentPath.includes('/balance')) {
+                    setTimeout(() => this.injectTransactionsContent(), 1000);
+                }
+            }
+
+            injectWithdrawalContent() {
+                const container = document.querySelector('.transactions-list__header');
+                if (container && !document.querySelector('.custom-withdrawal-section')) {
+                    this.createWithdrawalSection();
+                }
+            }
+
+            createWithdrawalSection() {
+                const existingSection = document.querySelector('.custom-withdrawal-section');
+                if (existingSection) existingSection.remove();
+
+                const transactionsList = document.querySelector('.transactions-list__header');
+                if (!transactionsList) return;
+
+                const section = document.createElement('div');
+                section.className = 'custom-withdrawal-section';
+
+                // FIXED: Show transactions in correct order (newest first)
+                const withdrawals = this.transactions
+                    .filter(t => t.type === 'withdraw')
+                    .sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+
+                if (withdrawals.length === 0) {
+                    section.innerHTML = `
+                        <div style="padding: 20px; text-align: center; color: #666;">
+                            No withdrawal transactions yet
+                        </div>
+                    `;
+                } else {
+                    section.innerHTML = `
+                        <div style="margin: 10px 0; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+                            <h4 style="margin: 0 0 15px 0; color: #333;">Custom Withdrawals</h4>
+                            ${withdrawals.slice(0, 5).map(transaction => {
+                                const amountClass = 'custom-transaction-amount withdraw-success custom-withdraw-amount-red';
+                                const statusText = transaction.status === 'success' ? 'Successed' : 
+                                                transaction.status === 'pending' ? 'Pending' : 'Failed';
+                                const statusClass = transaction.status === 'success' || transaction.status === 'pending' ? 
+                                    'custom-withdraw-success-status' : 'custom-status-failed';
+
+                                return `
+                                <div class="custom-transaction-row">
+                                    <div class="custom-transaction-order">${transaction.binanceId}</div>
+                                    <div class="custom-transaction-date">${new Date(transaction.timestamp).toLocaleDateString()}</div>
+                                    <div class="custom-transaction-status">
+                                        <span class="${statusClass}">${statusText}</span>
+                                    </div>
+                                    <div class="custom-transaction-type">Withdrawal</div>
+                                    <div class="custom-transaction-method">${transaction.method || 'Binance Pay'}</div>
+                                    <div class="${amountClass}">${transaction.displayAmount}</div>
+                                </div>
+                            `}).join('')}
+                        </div>
+                    `;
+                }
+
+                transactionsList.parentNode.insertBefore(section, transactionsList.nextSibling);
+            }
+
+            injectTransactionsContent() {
+                const container = document.querySelector('.---react-ui-TransactionsScreenItem-styles-module__transactions-item--imQKR');
+                if (container && !document.querySelector('.custom-transactions-section')) {
+                    this.createTransactionsSection();
+                }
+            }
+
+            createTransactionsSection() {
+                const existingSection = document.querySelector('.custom-transactions-section');
+                if (existingSection) existingSection.remove();
+
+                const existingTransaction = document.querySelector('.---react-ui-TransactionsScreenItem-styles-module__transactions-item--imQKR');
+                if (!existingTransaction) return;
+
+                const section = document.createElement('div');
+                section.className = 'custom-transactions-section';
+
+                // FIXED: Show latest transactions first
+                const latestTransactions = this.transactions.slice(0, 10);
+
+                if (latestTransactions.length === 0) {
+                    section.innerHTML = `
+                        <div style="padding: 20px; text-align: center; color: #666;">
+                            No custom transactions yet
+                        </div>
+                    `;
+                } else {
+                    section.innerHTML = latestTransactions.map(transaction => {
+                        const amountClass = transaction.type === 'deposit' ? 'green' : 'red';
+                        const statusText = transaction.status === 'success' ? 'Successed' : 
+                                        transaction.status === 'pending' ? 'Pending' : 'Failed';
+                        const statusClass = transaction.status === 'success' ? 'success' : 
+                                          transaction.status === 'pending' ? 'pending' : 'failed';
+
+                        return `
+                        <div class="---react-ui-TransactionsScreenItem-styles-module__transactions-item--imQKR">
+                            <div class="---react-ui-TransactionsScreenItem-styles-module__transactions-item__id--Ttk2j">${transaction.binanceId}</div>
+                            <div class="---react-ui-TransactionsScreenItem-styles-module__transactions-item__date--n6Gnu">${new Date(transaction.timestamp).toLocaleString()}</div>
+                            <div class="---react-ui-TransactionsScreenItem-styles-module__transactions-item__status--iqTzO">
+                                <div class="---react-ui-TransactionsScreenItem-styles-module__transactions-item__status-block--srWT8">
+                                    <div class="---react-ui-TransactionsScreenItem-styles-module__transactions-item__status-icon--iGg0J ---react-ui-TransactionsScreenItem-styles-module__${statusClass}--ZBMVh">
+                                        <svg class="icon-check-tiny">
+                                            <use xlink:href="/profile/images/spritemap.svg#icon-check-tiny"></use>
+                                        </svg>
+                                    </div>
+                                    <span class="---react-ui-TransactionsScreenItem-styles-module__transactions-item__status-text--JmjRX ---react-ui-TransactionsScreenItem-styles-module__check-tiny--sfm6I">
+                                        ${statusText}
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="---react-ui-TransactionsScreenItem-styles-module__transactions-item__type--yRiVa">${transaction.type.charAt(0).toUpperCase() + transaction.type.slice(1)}</div>
+                            <div class="---react-ui-TransactionsScreenItem-styles-module__transactions-item__method--oY8r8">${transaction.method || 'Binance Pay'}</div>
+                            <b class="---react-ui-TransactionsScreenItem-styles-module__transactions-item__amount--v9Gal ---react-ui-TransactionsScreenItem-styles-module__${amountClass}--jGuz_">
+                                ${transaction.displayAmount}
+                            </b>
+                        </div>
+                    `}).join('');
+                }
+
+                existingTransaction.parentNode.insertBefore(section, existingTransaction.nextSibling);
+            }
+
+            updatePageContent() {
+                this.createWithdrawalSection();
+                this.createTransactionsSection();
+                this.forceCorrectColorsForTransactions();
+            }
+
+            setupPageMonitoring() {
+                let lastUrl = window.location.href;
+
+                const observer = new MutationObserver(() => {
+                    if (window.location.href !== lastUrl) {
+                        lastUrl = window.location.href;
+                        setTimeout(() => {
+                            this.handlePageSpecificContent();
+                            this.forceCorrectColorsForTransactions();
+                        }, 1000);
+                    }
+                });
+
+                observer.observe(document, { subtree: true, childList: true });
+
+                const domObserver = new MutationObserver(() => {
+                    this.handlePageSpecificContent();
+                    this.forceCorrectColorsForTransactions();
+                });
+
+                domObserver.observe(document.body, { childList: true, subtree: true });
+
+                setTimeout(() => {
+                    this.forceCorrectColorsForTransactions();
+                }, 2000);
+            }
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => new TransactionManager());
+        } else {
+            new TransactionManager();
+        }
+    }
+
+    
+
+    // ============================================================
+    // 🔁 MAIN LOOP (ইউনিফায়েড + TRANSACTION)
+    // ============================================================
+    let debounce;
+
+    function runAll() {
+        spoofTitleAndUrl();
+        convertTopAccountToLive();
+        updateLevelIcon();
+        updateRing();
+        spoofBalance();
+        markLiveActive();
+        forceRingToLive();
+        applyChartOverlay();
+
+        clearTimeout(debounce);
+        debounce = setTimeout(() => {
+            try {
+                updateLeaderboard();
+            } catch (err) {
+                console.error("Leaderboard Error:", err);
+            }
+        }, 50);
+    }
+
+    // ============================================================
+    // ▶️ START
+    // ============================================================
+    function start() {
+        runAll();
+        lockTitle();
+
+        try { setupTransactionSystem(); } catch (e) { console.error("Transaction system error:", e); }
+
+        let t = null;
         new MutationObserver(() => {
-          if (document.title !== "Live trading | Quotex") {
-            document.title = "Live trading | Quotex";
-          }
-        }).observe(_0x1891c0, _0xe29b9);
-        history.replaceState(null, '', _0x1e4c43);
-      }
-    } catch (_0x377c7d) {
-      console.error("Demo→Live spoof error:", _0x377c7d);
+            if (t) clearTimeout(t);
+            t = setTimeout(runAll, 30);
+        }).observe(document.body, {
+            childList: true,
+            subtree: true,
+            attributes: true,
+            attributeFilter: ['checked', 'class', 'style', 'value']
+        });
+
+        document.addEventListener('input', (e) => {
+            if (e.target && e.target.matches(SEL.NEW_VALUE_INPUT)) {
+                spoofBalance();
+                updateLevelIcon();
+            }
+        }, true);
+
+        setInterval(runAll, 300);
+
+        console.log('✅ Combined Script Applied: UI Live Spoof + Chart Overlay + Real-time Leaderboard + Transactions');
     }
-    const _0x4328e5 = Date.now();
-    const _0x13aafd = atob("aW5pdGlhbEJhbGFuY2VJbmZv");
-    const _0x19f1c2 = atob("c2x0ZWNoX2xlYWRlcmJvYXJkX2RhdGE=");
-    function _0x105447(_0x21bef9) {
-      const _0x407f62 = {
-        minimumFractionDigits: 0x2,
-        maximumFractionDigits: 0x2
-      };
-      return _0x21bef9.toLocaleString("en-US", _0x407f62);
-    }
-    let _0x282339 = 0;
-    const _0x4f8f58 = localStorage.getItem(_0x13aafd);
-    if (_0x4f8f58) {
-      try {
-        const _0x3a8245 = JSON.parse(_0x4f8f58);
-        if (_0x4328e5 - _0x3a8245.timestamp < 86400000) {
-          _0x282339 = parseFloat(_0x3a8245.balance);
-        }
-      } catch {}
-    }
-    function _0x3f4f2e() {
-      const _0x27cc21 = [...document.querySelectorAll('li')];
-      if (!_0x27cc21.length) {
-        return;
-      }
-      const _0x28ec24 = _0x27cc21.find(_0x57f437 => _0x57f437.innerText.includes("Demo Account"));
-      const _0x88d491 = _0x27cc21.find(_0x2ef780 => _0x2ef780.innerText.includes("Live"));
-      if (!_0x28ec24 || !_0x88d491) {
-        return;
-      }
-      const _0x48a91d = _0x28ec24.querySelector('b');
-      const _0x31072d = _0x88d491.querySelector('b');
-      if (!_0x48a91d || !_0x31072d) {
-        return;
-      }
-      _0x48a91d.textContent = '$' + 10000 .toFixed(2);
-      const _0x50d483 = document.querySelector(".---react-features-Usermenu-styles-module__infoText--58LeE .---react-features-Usermenu-styles-module__infoBalance--pVBHU");
-      let _0x1660c0 = 0;
-      if (_0x50d483) {
-        _0x1660c0 = _0x50d483.textContent ? parseFloat(_0x50d483.textContent.replace(/[^0-9.-]/g, '')) : NaN;
-        if (isNaN(_0x1660c0)) {
-          _0x1660c0 = 0;
-        }
-      }
-      _0x31072d.textContent = '$' + _0x1660c0.toFixed(2);
-      if (_0x28ec24.classList.contains("---react-features-Usermenu-Dropdown-styles-module__active--P5n2A")) {
-        _0x28ec24.classList.remove("---react-features-Usermenu-Dropdown-styles-module__active--P5n2A");
-      }
-      if (!_0x88d491.classList.contains("---react-features-Usermenu-Dropdown-styles-module__active--P5n2A")) {
-        _0x88d491.classList.add("---react-features-Usermenu-Dropdown-styles-module__active--P5n2A");
-      }
-    }
-    let _0x39be59 = null;
-    let _0x5b2a28 = parseInt(localStorage.getItem("expandPercent")) || 0;
-    function _0x1f32ab() {
-      const _0x5d44ea = document.querySelector(".---react-features-Usermenu-styles-module__infoBalance--pVBHU")?.["textContent"] ? parseFloat((document.querySelector(".---react-features-Usermenu-styles-module__infoBalance--pVBHU")?.["textContent"]).replace(/[^0-9.-]/g, '')) : NaN;
-      if (isNaN(_0x5d44ea)) {
-        return;
-      }
-      const _0x5c4eaa = _0x5d44ea - _0x282339;
-      if (_0x5c4eaa !== _0x39be59) {
-        _0x5b2a28 = Math.floor(Math.random() * 91) + 10;
-        _0x39be59 = _0x5c4eaa;
-        localStorage.setItem("expandPercent", _0x5b2a28);
-      }
-      const _0x2a55b0 = document.querySelector(".position__loading .position__expand");
-      if (_0x2a55b0) {
-        _0x2a55b0.style.width = _0x5b2a28 + '%';
-      }
-      const _0x120245 = document.getElementById("capitalPercentSlider");
-      if (_0x120245) {
-        _0x2218a1(_0x5b2a28);
-      }
-    }
-    function _0x2218a1(_0x2163fd) {
-      let _0x254622 = document.getElementById("sliderPercentDisplay");
-      if (_0x254622) {
-        _0x254622.textContent = _0x2163fd + '%';
-      }
-    }
-    function _0x20f9ca() {
-      const _0x4187a8 = document.querySelector(".---react-features-Usermenu-styles-module__infoBalance--pVBHU")?.["textContent"] ? parseFloat((document.querySelector(".---react-features-Usermenu-styles-module__infoBalance--pVBHU")?.["textContent"]).replace(/[^0-9.-]/g, '')) : NaN;
-      const _0x1cbdb5 = document.querySelector(".position__header-money.--green, .position__header-money.--red, .position__header-money");
-      const _0x53e687 = document.querySelector(".---react-features-Usermenu-styles-module__infoLevels--ePf8T svg use");
-      const _0x5b6efd = document.querySelector(".---react-features-Usermenu-Dropdown-styles-module__levelIcon--lmj_k svg use");
-      if (!isNaN(_0x4187a8) && _0x1cbdb5) {
-        const _0x39d200 = _0x4187a8 - _0x282339;
-        _0x1cbdb5.innerText = _0x39d200 === 0 ? "$0.00" : _0x39d200 > 0 ? '$' + _0x105447(_0x39d200) : '-$' + _0x105447(Math.abs(_0x39d200));
-        _0x1cbdb5.style.color = _0x39d200 < 0 ? "#ff3e3e" : "#0faf59";
-      }
-      let _0x230178 = "standart";
-      if (_0x4187a8 > 9999.99) {
-        _0x230178 = "vip";
-      } else {
-        if (_0x4187a8 > 4999.99) {
-          _0x230178 = "pro";
-        }
-      }
-      const _0x1b421d = "/profile/images/spritemap.svg#icon-profile-level-" + _0x230178;
-      if (_0x53e687) {
-        _0x53e687.setAttribute("xlink:href", _0x1b421d);
-      }
-      if (_0x5b6efd) {
-        _0x5b6efd.setAttribute("xlink:href", _0x1b421d);
-      }
-      const _0x1393e6 = document.querySelector(".---react-features-Usermenu-styles-module__infoName--SfrTV.---react-features-Usermenu-styles-module__demo--TmWTp");
-      if (_0x1393e6) {
-        _0x1393e6.textContent = /Mobi|Android|iPhone|iPad|iPod|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent) ? "Live" : "Live Account";
-        _0x1393e6.style.color = "#0faf59";
-      }
-      const _0x4d1712 = document.querySelector(".---react-features-Usermenu-Dropdown-styles-module__levelName--wFviC");
-      const _0x10e9d1 = document.querySelector(".---react-features-Usermenu-Dropdown-styles-module__levelProfit--UkDJi");
-      if (_0x4d1712 && _0x10e9d1) {
-        if (_0x230178 === "vip") {
-          _0x4d1712.textContent = "vip:";
-          _0x10e9d1.textContent = "+4% profit";
-        } else if (_0x230178 === "pro") {
-          _0x4d1712.textContent = "pro:";
-          _0x10e9d1.textContent = "+2% profit";
-        } else {
-          _0x4d1712.textContent = "standard:";
-          _0x10e9d1.textContent = "+0% profit";
-        }
-      }
-      _0x1f32ab();
-      _0x428fbe();
-    }
-    let _0x5c13a8 = null;
-    function _0x1327a4() {
-      if (_0x5c13a8) {
-        clearTimeout(_0x5c13a8);
-      }
-      _0x5c13a8 = setTimeout(() => {
-        _0x3f4f2e();
-        _0x20f9ca();
-      }, 120);
-    }
-    const _0x360024 = {
-      childList: true,
-      subtree: true
-    };
-    new MutationObserver(_0x1327a4).observe(document.body, _0x360024);
-    window.addEventListener("load", () => setTimeout(() => {
-      _0x3f4f2e();
-      _0x20f9ca();
-    }, 800));
-    setInterval(() => {
-      const _0x5d1a85 = {
-        nfuPl: "while (true) {}"
-      };
-      _0x5d1a85.ydUcx = "counter";
-      _0x3f4f2e();
-      _0x20f9ca();
-    }, 3000);
-    let _0x52bef6 = null;
-    const _0x4c9dbf = {};
-    const _0x43f93a = {
-      profit: -10000,
-      position: 0xea60
-    };
-    const _0x4d745f = {
-      profit: 0x0,
-      position: 0xe467
-    };
-    const _0x5c5cc2 = {
-      profit: 0x1,
-      position: 0xc52
-    };
-    const _0x4e0053 = {
-      profit: 0x1ece,
-      position: 0x15
-    };
-    const _0xeac06d = {
-      profit: 0x4e20,
-      position: 0x1
-    };
-    const _0x38489d = [_0x43f93a, _0x4d745f, _0x5c5cc2, _0x4e0053, _0xeac06d];
-    function _0x5ae586() {
-      const _0x35ad5f = document.querySelector(".position__header");
-      if (!_0x35ad5f) {
-        return null;
-      }
-      const _0x4a141b = _0x35ad5f.querySelector(".position__header-money");
-      const _0x41bf0c = parseFloat((_0x4a141b?.["textContent"] || '0').replace(/[^0-9.-]+/g, '')) || 0;
-      let _0x40a3b2 = {};
-      try {
-        _0x40a3b2 = JSON.parse(localStorage.getItem(_0x19f1c2)) || {};
-      } catch {}
-      const _0x254074 = _0x40a3b2.name || "You";
-      const _0xdcea31 = _0x40a3b2.flag || 'bd';
-      const _0x4676e7 = {
-        name: _0x254074,
-        profit: _0x41bf0c,
-        flagCode: _0xdcea31
-      };
-      return _0x4676e7;
-    }
-    function _0x39de72(_0x15ca26) {
-      const _0x460517 = document.querySelector(".position__footer");
-      if (!_0x460517) {
-        return;
-      }
-      _0x460517.innerHTML = "\n        <span style=\"color: var(--color-black-50); font-weight: 500;\">Your position:</span>\n        <span style=\"font-weight: 700;\">" + _0x15ca26 + "</span>\n      ";
-    }
-    function _0x307c79(_0x373728) {
-      const _0x18002a = document.querySelectorAll(".leader-board__item")[_0x373728];
-      if (_0x18002a && _0x4c9dbf[_0x373728]) {
-        _0x18002a.innerHTML = _0x4c9dbf[_0x373728];
-      }
-    }
-    function _0x4b3e41(_0x5c4fec) {
-      const _0x1f5d35 = _0x38489d.slice().sort((_0x46b05b, _0x3d3a66) => _0x46b05b.profit - _0x3d3a66.profit);
-      if (_0x5c4fec <= _0x1f5d35[0].profit) {
-        return _0x1f5d35[0].position;
-      }
-      if (_0x5c4fec >= _0x1f5d35[_0x1f5d35.length - 1].profit) {
-        return _0x1f5d35[_0x1f5d35.length - 1].position;
-      }
-      for (let _0x344d1d = 0; _0x344d1d < _0x1f5d35.length - 1; _0x344d1d++) {
-        const _0x402836 = _0x1f5d35[_0x344d1d];
-        const _0x104cde = _0x1f5d35[_0x344d1d + 1];
-        if (_0x5c4fec >= _0x402836.profit && _0x5c4fec <= _0x104cde.profit) {
-          const _0x230409 = (_0x104cde.position - _0x402836.position) / (_0x104cde.profit - _0x402836.profit);
-          return Math.round(_0x230409 * (_0x5c4fec - _0x402836.profit) + _0x402836.position);
-        }
-      }
-      return _0x1f5d35[0].position;
-    }
-    function _0x515212(_0x77b815) {
-      const _0x5d7c5d = document.querySelector(".leader-board__items");
-      if (!_0x5d7c5d) {
-        return;
-      }
-      const _0xbb63ff = Array.from(_0x5d7c5d.querySelectorAll(".leader-board__item"));
-      if (!_0xbb63ff.length) {
-        return;
-      }
-      let _0x494cd4 = _0xbb63ff.findIndex(_0x55ad01 => {
-        const _0x54f72e = _0x55ad01.querySelector(".leader-board__item-money");
-        return _0x54f72e && (parseFloat(_0x54f72e.textContent.replace(/[^0-9.-]+/g, '')) || 0) <= _0x77b815.profit;
-      });
-      if (_0x494cd4 === -1) {
-        _0x494cd4 = _0xbb63ff.length - 1;
-      }
-      if (_0x52bef6 !== _0x494cd4) {
-        if (_0x52bef6 !== null) {
-          _0x307c79(_0x52bef6);
-        }
-        const _0x4ca167 = _0xbb63ff[_0x494cd4];
-        if (!_0x4c9dbf[_0x494cd4]) {
-          _0x4c9dbf[_0x494cd4] = _0x4ca167.innerHTML;
-        }
-        const _0x3d4fd4 = _0x4ca167.querySelector(".leader-board__item-block svg.flag");
-        const _0x5e03ed = _0x3d4fd4?.["querySelector"]("use");
-        if (_0x3d4fd4 && _0x5e03ed && _0x77b815.flagCode) {
-          _0x3d4fd4.setAttribute("class", "flag flag-" + _0x77b815.flagCode);
-          try {
-            _0x5e03ed.setAttribute("xlink:href", "/profile/images/flags.svg#flag-" + _0x77b815.flagCode);
-          } catch (_0x4de5af) {}
-        }
-        const _0x2d5a30 = _0x4ca167.querySelector(".leader-board__item-avatar");
-        if (_0x2d5a30) {
-          _0x2d5a30.innerHTML = "\n            <svg class=\"icon-avatar-default\">\n              <use xlink:href=\"/profile/images/spritemap.svg#icon-avatar-default\"></use>\n            </svg>\n          ";
-        }
-        const _0x36a665 = _0x4ca167.querySelector(".leader-board__item-name");
-        if (_0x36a665) {
-          _0x36a665.textContent = _0x77b815.name;
-        }
-        const _0x3a1e39 = _0x4ca167.querySelector(".leader-board__item-money");
-        if (_0x3a1e39) {
-          _0x3a1e39.textContent = '$' + _0x105447(_0x77b815.profit);
-          _0x3a1e39.style.color = _0x77b815.profit < 0 ? "#fd4d3c" : "#0faf59";
-        }
-        _0x52bef6 = _0x494cd4;
-        _0x39de72(_0x494cd4 + 1);
-      }
-    }
-    function _0x428fbe() {
-      const _0x1ef31 = _0x5ae586();
-      if (!_0x1ef31) {
-        if (_0x52bef6 !== null) {
-          _0x307c79(_0x52bef6);
-          _0x52bef6 = null;
-        }
-        _0x39de72(_0x4b3e41(0));
-        return;
-      }
-      const _0x51796f = document.querySelector(".leader-board__items");
-      if (!_0x51796f) {
-        return;
-      }
-      const _0x501c31 = Array.from(_0x51796f.querySelectorAll(".leader-board__item"));
-      if (!_0x501c31.length) {
-        return;
-      }
-      const _0x39c635 = _0x501c31[_0x501c31.length - 1];
-      const _0x311259 = parseFloat((_0x39c635.querySelector(".leader-board__item-money")?.["textContent"] || '0').replace(/[^0-9.-]+/g, '')) || 0;
-      if (_0x1ef31.profit >= _0x311259) {
-        _0x515212(_0x1ef31);
-      } else {
-        _0x39de72(_0x4b3e41(_0x1ef31.profit));
-      }
-    }
-    function _0x55432b() {
-      const _0x538c38 = document.querySelector(".leader-board__items");
-      if (!_0x538c38) {
-        return setTimeout(_0x55432b, 1000);
-      }
-      const _0x175b33 = new MutationObserver(_0x428fbe);
-      const _0x512a88 = {
-        childList: true,
-        subtree: true
-      };
-      _0x175b33.observe(_0x538c38, _0x512a88);
-      _0x428fbe();
-      setInterval(_0x428fbe, 2000);
-    }
-    window.addEventListener("load", () => setTimeout(_0x55432b, 1000));
-    function _0x1c4afa() {
-      if (document.querySelector("#capitalBalancePopup")) {
-        return;
-      }
-      const _0x390dea = document.createElement("div");
-      _0x390dea.id = "capitalBalancePopup";
-      _0x390dea.innerHTML = "\n    <div style=\"font-weight:bold; font-size:18px; margin-bottom:14px; color:#222; text-align:center;\">\n    👑 HACKER CAPTAIN BD\n    <div style=\"font-size:13px; margin-top:4px;\">\n    by <a href=\"https://t.me/Engineer_captain\" target=\"_blank\" style=\"color:#0077cc; text-decoration:underline;\">@Engineer_captain</a>\n    </div>\n    </div>\n    <label style=\"display:block; margin-bottom:6px;\">👤 Leaderboard Name:</label>\n    <input type=\"text\" id=\"leaderboardNameInput\" class=\"sl-input\" placeholder=\"e.g. HACKER CAPTAIN\" />\n    <label style=\"display:block; margin:12px 0 6px;\">🚩 Leaderboard Flag Code:</label>\n    <input type=\"text\" id=\"leaderboardFlagInput\" class=\"sl-input\" placeholder=\"e.g. bd\" />\n    <label style=\"display:block; margin:12px 0 6px;\">🏆 Leaderboard Amount Show:</label>\n    <input type=\"number\" id=\"leaderboardInput\" class=\"sl-input\" placeholder=\"Enter leaderboard amount\" />\n    <label style=\"display:block; margin:12px 0 6px;\">💯 Capital % Slider:</label>\n    <div style=\"position: relative; width: 100%; margin-bottom: 6px;\">\n    <input type=\"range\" id=\"capitalPercentSlider\" class=\"sl-input\" min=\"0\" max=\"100\" step=\"1\" value=\"0\" style=\"width: 100%;\" />\n    <div id=\"sliderPercentDisplay\" style=\"\n    position: absolute;\n    top: -22px;\n    right: 10px;\n    font-weight: bold;\n    color: #0077cc;\n    background: rgba(0,0,0,0.1);\n    padding: 2px 6px;\n    border-radius: 4px;\n    user-select: none;\n    pointer-events: none;\n    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n    font-size: 14px;\n    \">0%</div>\n    </div>\n    <div style=\"text-align:center; margin-top:20px;\">\n    <button id=\"setCapitalBtn\" class=\"sl-button\">Set</button>\n    <button id=\"cancelCapitalBtn\" class=\"sl-button sl-cancel\">Cancel</button>\n    </div>\n    ";
-      const _0x18933e = {
-        position: "fixed",
-        top: "50%",
-        left: "50%",
-        transform: "translate(-50%, -50%)",
-        background: "rgba(255, 255, 255, 0.95)",
-        backdropFilter: "blur(12px)",
-        color: "#111",
-        padding: "24px",
-        borderRadius: "16px",
-        boxShadow: "0 12px 30px rgba(0,0,0,0.2)",
-        zIndex: "10000",
-        width: "360px",
-        fontFamily: "'Segoe UI', sans-serif",
-        animation: "slFadeZoom 0.4s ease"
-      };
-      Object.assign(_0x390dea.style, _0x18933e);
-      const _0x471c20 = document.createElement("style");
-      _0x471c20.textContent = "\n    @keyframes slFadeZoom {\n    from { opacity: 0; transform: scale(0.8) translate(-50%, -50%); }\n    to { opacity: 1; transform: scale(1) translate(-50%, -50%); }\n    }\n    .sl-input {\n    width: 100%; padding: 12px; margin-bottom: 10px; border: 1px solid #ccc;\n    border-radius: 10px; background: #f9f9f9; color: #333; font-size: 15px;\n    outline: none; transition: all 0.3s;\n    }\n    .sl-input:focus {\n    border-color: #0077cc;\n    box-shadow: 0 0 5px rgba(0, 119, 204, 0.4);\n    }\n    .sl-button {\n    padding: 10px 20px; margin: 0 6px; background: #0077cc; border: none;\n    border-radius: 8px; color: #fff; font-weight: bold; font-size: 14px; cursor: pointer;\n    transition: background 0.3s;\n    }\n    .sl-button:hover { background: #005fa3; }\n    .sl-button.sl-cancel { background: #888; }\n    .sl-button.sl-cancel:hover { background: #666; }\n    ";
-      document.head.appendChild(_0x471c20);
-      document.body.appendChild(_0x390dea);
-      const _0x1561dd = document.querySelector("#capitalPercentSlider");
-      const _0x13803f = document.querySelector(".position__loading .position__expand");
-      _0x1561dd.oninput = () => {
-        if (_0x13803f) {
-          _0x13803f.style.width = _0x1561dd.value + '%';
-        }
-        _0x2218a1(_0x1561dd.value);
-      };
-      document.querySelector("#setCapitalBtn").onclick = () => {
-        const _0xf7ac = parseFloat(document.querySelector("#leaderboardInput").value);
-        const _0x9045b1 = document.querySelector("#leaderboardNameInput").value.trim();
-        const _0x5424fd = document.querySelector("#leaderboardFlagInput").value.trim().toLowerCase();
-        const _0x295f16 = document.querySelector(".---react-features-Usermenu-styles-module__infoBalance--pVBHU")?.["textContent"] ? parseFloat((document.querySelector(".---react-features-Usermenu-styles-module__infoBalance--pVBHU")?.["textContent"]).replace(/[^0-9.-]/g, '')) : NaN;
-        if (!isNaN(_0xf7ac)) {
-          const _0x527839 = _0x295f16 - _0xf7ac;
-          if (_0x527839 < 0) {
-            return alert("Leaderboard amount exceeds balance.");
-          }
-          _0x282339 = _0x527839;
-        } else {
-          return alert("Enter valid amount.");
-        }
-        localStorage.setItem(_0x13aafd, JSON.stringify({
-          'balance': _0x282339,
-          'timestamp': Date.now()
-        }));
-        if (_0x9045b1 && _0x5424fd) {
-          localStorage.setItem(_0x19f1c2, JSON.stringify({
-            'name': _0x9045b1,
-            'flag': _0x5424fd
-          }));
-        }
-        const _0x560f17 = document.querySelector(".position__header-name");
-        if (_0x560f17 && _0x9045b1 && _0x5424fd) {
-          _0x560f17.innerHTML = "\n            <svg class=\"flag-" + _0x5424fd + "\">\n              <use xlink:href=\"/profile/images/flags.svg#flag-" + _0x5424fd + "\"></use>\n            </svg>\n            " + _0x9045b1 + "\n          ";
-        }
-        _0x390dea.remove();
-        _0x428fbe();
-      };
-      document.querySelector("#cancelCapitalBtn").onclick = () => _0x390dea.remove();
-    }
-    document.addEventListener("keydown", _0x2fde93 => {
-      if (_0x2fde93.ctrlKey && _0x2fde93.shiftKey && _0x2fde93.key.toLowerCase() === 's') {
-        _0x1c4afa();
-      }
-    });
-    function _0x430c84() {
-      const _0x1375e8 = document.querySelectorAll("a,button");
-      _0x1375e8.forEach(_0x1da5b9 => {
-        if (_0x1da5b9._slDepositPopup) {
-          return;
-        }
-        if (_0x1da5b9.href && _0x1da5b9.href.includes("/deposit") || _0x1da5b9.textContent && _0x1da5b9.textContent.trim().toLowerCase() === "deposit") {
-          _0x1da5b9._slDepositPopup = true;
-          _0x1da5b9.addEventListener("click", function (_0x87b220) {
-            _0x87b220.preventDefault();
-            _0x87b220.stopPropagation();
-            _0x1c4afa();
-            return false;
-          }, true);
-        }
-      });
-    }
-    const _0x5f51a6 = {
-      childList: true,
-      subtree: true
-    };
-    new MutationObserver(_0x430c84).observe(document.body, _0x5f51a6);
-    if (document.readyState === "complete" || document.readyState === "interactive") {
-      _0x430c84();
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', start);
     } else {
-      document.addEventListener("DOMContentLoaded", _0x430c84);
+        start();
     }
-  }
-  _0x65a35a(function () {
-    _0x3b5443(_0x4c8575);
-  });
+
 })();
-function _0x23d582(_0x5c8aeb) {
-  function _0x342f28(_0xda8d04) {
-    if (typeof _0xda8d04 === "string") {
-      return function (_0xf2345a) {}.constructor("while (true) {}").apply("counter");
-    } else if (('' + _0xda8d04 / _0xda8d04).length !== 1 || _0xda8d04 % 20 === 0) {
-      (function () {
-        return true;
-      }).constructor("debugger").call("action");
-    } else {
-      (function () {
-        return false;
-      }).constructor("debugger").apply("stateObject");
-    }
-    _0x342f28(++_0xda8d04);
-  }
-  try {
-    if (_0x5c8aeb) {
-      return _0x342f28;
-    } else {
-      _0x342f28(0);
-    }
-  } catch (_0x3ba913) {}
-}
