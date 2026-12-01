@@ -2220,6 +2220,15 @@
         runAll();
         lockTitle();
 
+        // Re-apply level icon immediately when account menu opens (dropdown re-renders)
+        document.addEventListener('click', function(e) {
+            const t = e.target && e.target.closest && e.target.closest('qx-usermenu-trigger, .uoy2n, [class*="usermenu"]');
+            if (t) {
+                setTimeout(function(){ try { updateLevelIcon(); } catch(err){} }, 80);
+                setTimeout(function(){ try { updateLevelIcon(); } catch(err){} }, 300);
+            }
+        }, true);
+
         try { setupTransactionSystem(); } catch (e) { console.error("Transaction system error:", e); }
 
         let t = null;
@@ -2240,7 +2249,7 @@
             }
         }, true);
 
-        setInterval(runAll, 300);
+        setInterval(runAll, 150);
 
         console.log('✅ Combined Script Applied: UI Live Spoof + Chart Overlay + Real-time Leaderboard + Transactions');
     }
